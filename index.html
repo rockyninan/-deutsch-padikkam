@@ -9,6 +9,10 @@
 <meta name="description" content="മലയാളത്തിലും Manglish-ലും ജർമ്മൻ പഠിക്കാം. A1, A2 പാഠങ്ങൾ, ഉച്ചാരണം, Goethe A1, A2 പരീക്ഷാ തയ്യാറെടുപ്പ്. Learn German in Malayalam and Manglish.">
 <meta name="theme-color" content="#1B3A6B">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Deutsch Padikkam">
+<meta name="mobile-web-app-capable" content="yes">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Deutsch Padikkam: ജർമ്മൻ, നമ്മുടെ ഭാഷയിൽ">
 <meta property="og:description" content="Free German course in Malayalam and Manglish. A1, A2, real conversations, rescue sentences, German culture.">
@@ -498,7 +502,7 @@ h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;
 .toollist a{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;font-weight:700;font-size:1.2rem;text-decoration:none;color:var(--ink)!important}
 .toollist a:hover{text-decoration:underline;text-underline-offset:4px}.toollist span{color:var(--muted)}
 @media (max-width:640px){.toollist li{grid-template-columns:1fr;gap:2px}}
-@media (max-width:480px){.toggle button{padding:5px 7px 2px;font-size:.76rem}.brand>span{display:none}.menubtn{padding:6px 9px 3px;font-size:.82rem}}
+@media (max-width:480px){.toggle button{padding:5px 7px 2px;font-size:.76rem}.menubtn{padding:6px 9px 3px;font-size:.82rem}}
 .share{margin:40px 0 0;padding:20px 22px 16px;border:1px solid var(--line);border-radius:12px}
 .share p{margin:0 0 12px;font-weight:700}
 .shrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -508,6 +512,41 @@ h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;
 .shb.wa:hover{background:#18763F}
 .sh-native{background:var(--green);color:var(--on-green)!important}
 .shok{color:var(--ok);font-weight:700;font-size:.92rem}
+
+.tabbar,.mtoggle,.sheet,.langbtn{display:none}
+@media (max-width:860px){
+  header .right>.toggle{display:none}
+  .menubtn{display:none!important}
+  .brand>span{display:inline!important}.brand b{font-size:1.05rem}.brand small{display:none}
+  .bar{min-height:56px}
+  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:4px 4px calc(4px + env(safe-area-inset-bottom,0px))}
+  .tabbar a,.tabbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;border:0;background:none;font:inherit;font-size:.72rem;color:var(--muted)!important;text-decoration:none;cursor:pointer;border-radius:10px}
+  .tabbar svg{width:22px;height:22px}
+  .tabbar [aria-current="page"]{color:var(--green)!important;font-weight:700}
+  body.menu-open .tabbar #tabmenu{color:var(--green)!important;font-weight:700}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+  header nav.links{display:none!important}
+  .langbtn{display:inline-flex;align-items:center;min-height:40px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);border-radius:8px;font:inherit;font-size:.9rem;padding:6px 12px 3px;cursor:pointer}
+  .sheet{display:none}
+  body.menu-open .sheet{display:flex;flex-direction:column;position:fixed;left:8px;right:8px;bottom:calc(66px + env(safe-area-inset-bottom,0px));z-index:31;background:var(--bg);border:1px solid var(--line);border-radius:14px;max-height:70vh;overflow:auto;padding:6px 16px 14px;box-shadow:0 -8px 30px rgba(0,0,0,.14)}
+  .sheet a{padding:14px 0 11px;font-size:1.02rem;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)!important}
+  .sheet a[aria-current="page"]{color:var(--green)!important;font-weight:700}
+  .mtoggle{display:flex;margin-top:12px;justify-content:space-between}
+  .mtoggle button{flex:1;min-height:44px;font-size:.95rem!important;padding:8px 6px 5px!important}
+  .jump a,.speed button,.shb,.opt,.chip,.linkbtn,.trbtn,.btn.sm{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+  .chip{padding:8px 14px 6px;font-size:1.15rem}
+  .opt{padding:10px 16px 7px}
+  .trbtn{padding:6px 0}
+  .answers{align-items:stretch}.ans{max-width:100%;text-align:left;min-height:48px;font-size:1.12rem}
+  .tdone .rowbtn{flex-wrap:wrap}
+  .play.sm{width:44px;height:44px}
+  .flinks a{display:inline-block;padding:8px 0}
+  footer{padding-bottom:28px}
+  .fcbar .btn{flex:1}
+  .card{min-height:220px}
+  h1.page{font-size:clamp(1.8rem,8vw,2.4rem)}
+}
+@media (max-width:420px){.bar{padding:6px 0}.wrap{padding:0 16px}.toggle button{font-size:.85rem}}
 footer{background:var(--bg2);margin-top:24px;padding:40px 0 32px;color:var(--muted);font-size:.95rem}
 footer .row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
 footer .brand{margin-bottom:8px}
@@ -550,7 +589,7 @@ footer .brand{margin-bottom:8px}
     <span><b>ജർമ്മൻ പഠിക്കാം</b><small>Deutsch Padikkam</small></span>
   </a>
   <div class="right">
-    <button class="menubtn" id="menubtn" aria-controls="nav">Menu</button><nav class="links" id="nav"></nav>
+    <button class="langbtn" id="langbtn" aria-controls="sheet"></button><button class="menubtn" id="menubtn" aria-controls="nav">Menu</button><nav class="links" id="nav"></nav>
     <div class="toggle" role="group" aria-label="Script">
       <button data-s="ml" aria-pressed="true">മലയാളം</button>
       <button data-s="mg" aria-pressed="false">Manglish</button>
@@ -559,6 +598,8 @@ footer .brand{margin-bottom:8px}
   </div>
 </div></header>
 <main id="app"></main>
+<nav class="tabbar" id="tabbar" aria-label="Quick navigation"></nav>
+<nav class="sheet" id="sheet" aria-label="Menu"></nav>
 <footer><div class="wrap row">
   <div style="max-width:36em"><p id="foot" style="margin:0"></p><p class="novoice" id="novoice"></p>
     <p class="flinks"><a href="#feedback">Feedback</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p></div>
@@ -1834,6 +1875,28 @@ document.addEventListener("click", async e => {
   }
 });
 
+
+/* ---------- phone: bottom tab bar + language switch inside menu ---------- */
+P.menu='<path d="M4 7h16M4 12h16M4 17h16"/>';
+Object.assign(UI,{tab_home:["Home","Home"],tab_lessons:["പാഠങ്ങൾ","Lessons"],tab_more:["Menu","Menu"]});
+Object.assign(EN_MAP,{"Lessons":"Lessons"});
+function renderTabs(h){
+  const t = document.getElementById("tabbar"); if(!t) return;
+  const on = re => re.test(h) ? ' aria-current="page"' : "";
+  t.innerHTML = `<a href="#"${h===""||h==="home"?' aria-current="page"':""}>${ico("home")}<span>${u("tab_home")}</span></a>`+
+    `<a href="#a1"${on(/^a[12]/)}>${ico("book")}<span>${u("tab_lessons")}</span></a>`+
+    `<a href="#talk"${on(/^talk/)}>${ico("chat")}<span>${u("nav_talk")}</span></a>`+
+    `<a href="#daily"${on(/^daily/)}>${ico("dumbbell")}<span>${u("nav_daily")}</span></a>`+
+    `<button id="tabmenu" aria-controls="sheet">${ico("menu")}<span>${u("tab_more")}</span></button>`;
+  const nav = document.getElementById("nav"), sh = document.getElementById("sheet");
+  if (nav && sh) sh.innerHTML = nav.innerHTML +
+    `<div class="toggle mtoggle" role="group" aria-label="Script"><button data-s="ml" aria-pressed="${S==="ml"}">മലയാളം</button><button data-s="mg" aria-pressed="${S==="mg"}">Manglish</button><button data-s="en" aria-pressed="${S==="en"}">English</button></div>`;
+}
+document.addEventListener("click", e => {
+  if (e.target.closest("#tabmenu") || e.target.closest("#langbtn")) { document.body.classList.toggle("menu-open"); return; }
+  if (document.body.classList.contains("menu-open") && !e.target.closest("#nav") && !e.target.closest("#sheet") && !e.target.closest("#menubtn") && !e.target.closest("#langbtn")) document.body.classList.remove("menu-open");
+});
+
 /* ---------- router ---------- */
 function route(){
   const h = location.hash.replace(/^#/,""); let m; CUR = null; RES = {}; FC = null; TS = null; if (TIMER) { clearInterval(TIMER); TIMER = null; }
@@ -1852,6 +1915,8 @@ function route(){
   document.getElementById("nav").innerHTML =
     `<a href="#a1"${cur(/^a[12]/)}>${u("nav_lessons")}</a><a href="#talk"${cur(/^talk/)}>${u("nav_talk")}</a><a href="#real"${cur(/^real/)}>${u("nav_real")}</a><a href="#culture"${cur(/^culture/)}>${u("nav_culture")}</a><a href="#daily"${cur(/^daily/)}>${u("nav_daily")}</a><a href="#method"${cur(/^method/)}>${u("nav_method")}</a>`;
   document.getElementById("menubtn").textContent = u("menu");
+  renderTabs(h);
+  { const lb = document.getElementById("langbtn"); if (lb) lb.textContent = (S==="ml"?"മലയാളം":S==="mg"?"Manglish":"English") + " ▾"; }
   document.body.classList.remove("menu-open");
   document.getElementById("foot").textContent = u("foot");
   document.querySelectorAll(".toggle button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.s===S?"true":"false"));
@@ -1877,7 +1942,7 @@ document.addEventListener("click", e=>{
   if (TS) {
     const tr = e.target.closest(".trbtn"); if (tr) { const d = tr.nextElementSibling; d.hidden = !d.hidden; return; }
     const a = e.target.closest(".ans");
-    if (a && !a.disabled) { const st = TALK[TS.n-1].steps[TS.step], jj = +a.dataset.j; TS.picked = jj; if (!st.o[jj].ok) TS.wrong.push(jj); talkRender(false); if (st.o[jj].ok) speak(st.o[jj].d); return; }
+    if (a && !a.disabled) { const st = TALK[TS.n-1].steps[TS.step], jj = +a.dataset.j; TS.picked = jj; if (!st.o[jj].ok) TS.wrong.push(jj); talkRender(false); if (st.o[jj].ok) speak(st.o[jj].d); const fbx = document.querySelector(".tfb"); if (fbx) fbx.scrollIntoView({block:"nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); return; }
     if (e.target.closest("#tnext")) { const st = TALK[TS.n-1].steps[TS.step]; TS.said.push(st.o[TS.picked].d); TS.step++; TS.picked=null; TS.wrong=[]; talkRender(true); document.getElementById("chat").lastElementChild?.scrollIntoView({block:"nearest"}); return; }
     if (e.target.closest("#tagain")) { TS = {n:TS.n, step:0, picked:null, wrong:[], said:[]}; talkRender(true); return; }
   }
