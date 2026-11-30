@@ -22,114 +22,12 @@
 <meta property="og:locale" content="ml_IN">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-@font-face {
-  font-family: 'Anek Malayalam';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 100 800;
-  font-stretch: 75% 125%;
-  src: url(fonts/anek-malayalam-malayalam-standard-normal.woff2) format('woff2-variations');
-  unicode-range: U+0307,U+0323,U+0951-0952,U+0964-0965,U+0D00-0D7F,U+1CDA,U+1CF2,U+200C-200D,U+20B9,U+25CC,U+A830-A832;
-}
-@font-face {
-  font-family: 'Anek Malayalam';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 100 800;
-  font-stretch: 75% 125%;
-  src: url(fonts/anek-malayalam-latin-ext-standard-normal.woff2) format('woff2-variations');
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Anek Malayalam';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 100 800;
-  font-stretch: 75% 125%;
-  src: url(fonts/anek-malayalam-latin-standard-normal.woff2) format('woff2-variations');
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: 'Newsreader';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 200 800;
-  src: url(fonts/newsreader-latin-ext-standard-normal.woff2) format('woff2-variations');
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Newsreader';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 200 800;
-  src: url(fonts/newsreader-latin-standard-normal.woff2) format('woff2-variations');
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: 'Newsreader';
-  font-style: italic;
-  font-display: swap;
-  font-weight: 200 800;
-  src: url(fonts/newsreader-latin-ext-standard-italic.woff2) format('woff2-variations');
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Newsreader';
-  font-style: italic;
-  font-display: swap;
-  font-weight: 200 800;
-  src: url(fonts/newsreader-latin-standard-italic.woff2) format('woff2-variations');
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: 'Manjari';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 400;
-  src: url(fonts/manjari-malayalam-400-normal.woff2) format('woff2'), url(fonts/manjari-malayalam-400-normal.woff) format('woff');
-  unicode-range: U+0307,U+0323,U+0951-0952,U+0964-0965,U+0D00-0D7F,U+1CDA,U+1CF2,U+200C-200D,U+20B9,U+25CC,U+A830-A832;
-}
-@font-face {
-  font-family: 'Manjari';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 400;
-  src: url(fonts/manjari-latin-ext-400-normal.woff2) format('woff2'), url(fonts/manjari-latin-ext-400-normal.woff) format('woff');
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Manjari';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 400;
-  src: url(fonts/manjari-latin-400-normal.woff2) format('woff2'), url(fonts/manjari-latin-400-normal.woff) format('woff');
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-@font-face {
-  font-family: 'Manjari';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 700;
-  src: url(fonts/manjari-malayalam-700-normal.woff2) format('woff2'), url(fonts/manjari-malayalam-700-normal.woff) format('woff');
-  unicode-range: U+0307,U+0323,U+0951-0952,U+0964-0965,U+0D00-0D7F,U+1CDA,U+1CF2,U+200C-200D,U+20B9,U+25CC,U+A830-A832;
-}
-@font-face {
-  font-family: 'Manjari';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 700;
-  src: url(fonts/manjari-latin-ext-700-normal.woff2) format('woff2'), url(fonts/manjari-latin-ext-700-normal.woff) format('woff');
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
-}
-@font-face {
-  font-family: 'Manjari';
-  font-style: normal;
-  font-display: swap;
-  font-weight: 700;
-  src: url(fonts/manjari-latin-700-normal.woff2) format('woff2'), url(fonts/manjari-latin-700-normal.woff) format('woff');
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
-}
-
+@font-face{font-family:'Baloo Chettan 2';font-style:normal;font-display:swap;font-weight:400 800;src:url(fonts/baloo-chettan-2-malayalam-wght-normal.woff2) format('woff2-variations');unicode-range:U+0307,U+0323,U+0951-0952,U+0964-0965,U+0D00-0D7F,U+1CDA,U+1CF2,U+200C-200D,U+20B9,U+25CC,U+A830-A832}
+@font-face{font-family:'Baloo Chettan 2';font-style:normal;font-display:swap;font-weight:400 800;src:url(fonts/baloo-chettan-2-latin-wght-normal.woff2) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Baloo Chettan 2';font-style:normal;font-display:swap;font-weight:400 800;src:url(fonts/baloo-chettan-2-latin-ext-wght-normal.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Anek Malayalam';font-style:normal;font-display:swap;font-weight:100 800;src:url(fonts/anek-malayalam-malayalam-wght-normal.woff2) format('woff2-variations');unicode-range:U+0307,U+0323,U+0951-0952,U+0964-0965,U+0D00-0D7F,U+1CDA,U+1CF2,U+200C-200D,U+20B9,U+25CC,U+A830-A832}
+@font-face{font-family:'Anek Malayalam';font-style:normal;font-display:swap;font-weight:100 800;src:url(fonts/anek-malayalam-latin-wght-normal.woff2) format('woff2-variations');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Anek Malayalam';font-style:normal;font-display:swap;font-weight:100 800;src:url(fonts/anek-malayalam-latin-ext-wght-normal.woff2) format('woff2-variations');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{
   --bg:#FFFFFF; --bg2:#F1F4F9; --ink:#121A2B; --muted:#5A6478; --line:#DCE2EC;
   --green:#1B3A6B; --green2:#132C52; --on-green:#FFFFFF; --tur:#E3A21A; --tur-soft:#FBEFD0; --tur-ink:#7A5200;
@@ -147,9 +45,9 @@
   --red:#E58A7C; --ok:#6CC191; --water:#1B2C4A; --sky:#111A2C; color-scheme:dark; }
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manjari","Noto Sans Malayalam",system-ui,sans-serif;font-size:1.0625rem;line-height:1.7;-webkit-font-smoothing:antialiased}
-.disp{font-family:"Anek Malayalam","Manjari",system-ui,sans-serif;font-variation-settings:"wdth" 88}
-.de{font-family:"Newsreader",Georgia,"Times New Roman",serif}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:1.0625rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+.disp{font-family:var(--fh)}
+.de{font-family:var(--fd)}
 a{color:var(--green)}
 :focus-visible{outline:3px solid var(--tur);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
@@ -161,8 +59,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;min-height:68px;flex-wrap:wrap;padding:8px 0}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .brand .mark{width:34px;height:34px;flex:none}
-.brand b{font-family:"Anek Malayalam",sans-serif;font-weight:700;font-size:1.15rem;line-height:1;font-variation-settings:"wdth" 90}
-.brand small{display:block;font-family:"Newsreader",serif;font-style:italic;color:var(--muted);font-size:.9rem;line-height:1.2}
+.brand b{font-family:var(--fh);font-weight:700;font-size:1.15rem;line-height:1}
+.brand small{display:block;font-family:var(--fd);font-style:italic;color:var(--muted);font-size:.9rem;line-height:1.2}
 .right{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 nav.links{display:flex;gap:22px}
 nav.links a{text-decoration:none;color:var(--muted);font-size:.98rem;padding:4px 0;border-bottom:2px solid transparent}
@@ -183,13 +81,13 @@ a.btn{color:var(--on-green)}
 /* home hero */
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:56px 0 64px}
 .kicker{color:var(--tur-ink);font-weight:700;margin:0 0 14px}
-.hero h1{font-family:"Anek Malayalam",sans-serif;font-weight:800;font-variation-settings:"wdth" 82;font-size:clamp(2.6rem,6.2vw,4.6rem);line-height:1.08;margin:0 0 18px;letter-spacing:-.015em}
+.hero h1{font-family:var(--fh);font-weight:800;font-size:clamp(2.6rem,6.2vw,4.6rem);line-height:1.08;margin:0 0 18px;letter-spacing:-.015em}
 .hero .sub{font-size:1.15rem;color:var(--muted);max-width:30em;margin:0 0 28px}
 .hero .cta{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
 .art svg{width:100%;height:auto;display:block}
 .demo{margin-top:36px;display:flex;align-items:center;gap:18px;padding:18px 20px;border:1px solid var(--line);border-left:4px solid var(--tur);border-radius:8px;background:var(--bg);max-width:30rem}
 .demo .w{flex:1;min-width:0}
-.demo .g{font-family:"Newsreader",serif;font-size:1.7rem;line-height:1.15;font-weight:500}
+.demo .g{font-family:var(--fd);font-size:1.7rem;line-height:1.15;font-weight:500}
 .demo .p{color:var(--muted);font-size:.98rem}
 .demo .next{background:none;border:0;color:var(--muted);font:inherit;font-size:.9rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:4px}
 .play{width:46px;height:46px;border-radius:50%;border:0;background:var(--green);color:var(--on-green);cursor:pointer;display:inline-grid;place-items:center;padding:0;flex:none;transition:transform .12s}
@@ -204,8 +102,8 @@ a.btn{color:var(--on-green)}
 .lv{position:relative;overflow:hidden;border-radius:14px;padding:36px 36px 32px;min-height:300px;display:flex;flex-direction:column;text-decoration:none}
 .lv.a1{background:var(--green);color:#fff}
 .lv.a2{background:var(--tur-soft);color:var(--ink)}
-.lv .big{font-family:"Newsreader",serif;font-weight:600;font-size:6.5rem;line-height:.85;letter-spacing:-.03em}
-.lv h2{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;font-size:1.6rem;margin:22px 0 6px;line-height:1.25}
+.lv .big{font-family:var(--fd);font-weight:600;font-size:6.5rem;line-height:.85;letter-spacing:-.03em}
+.lv h2{font-family:var(--fh);font-size:1.6rem;margin:22px 0 6px;line-height:1.25}
 .lv p{margin:0 0 24px;max-width:24em;opacity:.88}
 .lv .go{margin-top:auto;font-weight:700;display:inline-flex;gap:8px;align-items:center}
 .lv .deco{position:absolute;right:-20px;top:-10px;width:220px;opacity:.16;pointer-events:none}
@@ -215,12 +113,12 @@ a.btn{color:var(--on-green)}
 /* verb-at-the-end feature */
 .feature{background:var(--bg2);padding:72px 0}
 .feature .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
-.feature h2,.sec-h{font-family:"Anek Malayalam",sans-serif;font-weight:700;font-variation-settings:"wdth" 86;font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.2;margin:0 0 14px}
+.feature h2,.sec-h{font-family:var(--fh);font-weight:700;font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.2;margin:0 0 14px}
 .feature p{color:var(--muted);margin:0 0 12px;max-width:28em}
 .sent{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
 .sent span{padding:9px 12px 6px;border-radius:6px;background:var(--bg);border:1px solid var(--line);font-size:1.05rem}
 .sent span.v{background:var(--tur);border-color:var(--tur);color:#2A1C00;font-weight:700}
-.sent.de span{font-family:"Newsreader",serif;font-size:1.15rem}
+.sent.de span{font-family:var(--fd);font-size:1.15rem}
 .sent-l{font-size:.88rem;color:var(--muted);margin:18px 0 6px}
 
 /* exam teaser */
@@ -228,9 +126,9 @@ a.btn{color:var(--on-green)}
 .teaser .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
 .tcard{border:1px solid var(--line);border-radius:12px;padding:26px 26px 22px;text-decoration:none;color:var(--ink);display:block;transition:border-color .15s}
 .tcard:hover{border-color:var(--green)}
-.tcard h3{font-family:"Newsreader",serif;font-weight:600;font-size:1.4rem;margin:0 0 14px}
+.tcard h3{font-family:var(--fd);font-weight:600;font-size:1.4rem;margin:0 0 14px}
 .tcard .meta{display:flex;gap:28px;margin-top:14px;color:var(--muted);font-size:.95rem}
-.tcard .meta b{display:block;font-family:"Newsreader",serif;font-size:1.6rem;color:var(--ink);font-weight:600;line-height:1.1}
+.tcard .meta b{display:block;font-family:var(--fd);font-size:1.6rem;color:var(--ink);font-weight:600;line-height:1.1}
 
 /* generic page */
 .crumb{color:var(--muted);font-size:.92rem;margin:28px 0 0}
@@ -239,7 +137,7 @@ a.btn{color:var(--on-green)}
 .phead{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;margin:24px 0 32px}
 .badge{width:88px;height:88px;border-radius:20px;background:var(--tur-soft);color:var(--tur-ink);display:grid;place-items:center}
 .badge svg{width:44px;height:44px}
-h1.page{font-family:"Anek Malayalam",sans-serif;font-weight:800;font-variation-settings:"wdth" 84;font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;margin:0;letter-spacing:-.01em}
+h1.page{font-family:var(--fh);font-weight:800;font-size:clamp(2rem,5vw,3.1rem);line-height:1.12;margin:0;letter-spacing:-.01em}
 .phead .de{color:var(--muted);font-style:italic;font-size:1.2rem;margin:6px 0 0}
 .progress{height:4px;background:var(--line);border-radius:2px;margin:0 0 36px;overflow:hidden}
 .progress i{display:block;height:100%;background:var(--tur)}
@@ -254,15 +152,15 @@ h1.page{font-family:"Anek Malayalam",sans-serif;font-weight:800;font-variation-s
 .node svg{width:24px;height:24px}
 .path .ok .node{background:var(--green);border-color:var(--green);color:#fff}
 .path .t b{display:block;font-weight:700;font-size:1.08rem;line-height:1.35}
-.path .t small{font-family:"Newsreader",serif;font-style:italic;color:var(--muted);font-size:1rem}
-.path .n{font-family:"Newsreader",serif;color:var(--muted);font-size:.95rem;white-space:nowrap}
+.path .t small{font-family:var(--fd);font-style:italic;color:var(--muted);font-size:1rem}
+.path .n{font-family:var(--fd);color:var(--muted);font-size:.95rem;white-space:nowrap}
 @media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) .node{color:var(--green2)} }
 :root[data-theme="dark"] .node{color:var(--green2)}
 
 /* phrases */
 .cols{display:grid;grid-template-columns:120px 1fr 1fr 46px;gap:0 20px;font-size:.85rem;color:var(--muted);padding:0 0 8px;border-bottom:1px solid var(--line)}
 .ph{display:grid;grid-template-columns:1fr 1fr 46px;gap:6px 20px;align-items:center;padding:16px 0 14px;border-bottom:1px solid var(--line)}
-.ph .g{font-family:"Newsreader",serif;font-size:1.4rem;line-height:1.25;font-weight:500}
+.ph .g{font-family:var(--fd);font-size:1.4rem;line-height:1.25;font-weight:500}
 .ph .s{color:var(--muted);font-size:.98rem;margin-top:2px}
 .ph .m{font-size:1.02rem}
 .hdr{display:grid;grid-template-columns:1fr 1fr 46px;gap:20px;font-size:.85rem;color:var(--muted);padding:0 0 8px;border-bottom:2px solid var(--ink)}
@@ -270,7 +168,7 @@ h1.page{font-family:"Anek Malayalam",sans-serif;font-weight:800;font-variation-s
 .note svg{width:26px;height:26px;color:var(--tur-ink);margin-top:2px}
 .note b{display:block;color:var(--tur-ink);margin-bottom:2px}
 .quiz{margin:48px 0 0;border:1px solid var(--line);border-radius:12px;padding:8px 24px 18px}
-.quiz h2{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;font-size:1.35rem;margin:16px 0 4px}
+.quiz h2{font-family:var(--fh);font-size:1.35rem;margin:16px 0 4px}
 .q{padding:16px 0 10px;border-top:1px solid var(--line)}
 .q:first-of-type{border-top:0}
 .q p{margin:0 0 12px;font-weight:700}
@@ -289,13 +187,13 @@ h1.page{font-family:"Anek Malayalam",sans-serif;font-weight:800;font-variation-s
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin:0 0 48px}
 .fact{padding:18px 16px 14px 0}
 .fact+.fact{padding-left:16px;border-left:1px solid var(--line)}
-.fact .v{font-family:"Newsreader",serif;font-size:2.4rem;font-weight:600;line-height:1}
+.fact .v{font-family:var(--fd);font-size:2.4rem;font-weight:600;line-height:1}
 .fact .k{color:var(--muted);font-size:.92rem;margin-top:6px}
 .viz{margin:0 0 12px}
 .viz-l{font-size:.88rem;color:var(--muted);margin:0 0 8px}
 .tl{display:flex;height:56px;border-radius:8px;overflow:hidden;gap:3px}
 .tl div{display:flex;flex-direction:column;justify-content:center;padding:0 12px;color:#fff;min-width:0}
-.tl div b{font-family:"Newsreader",serif;font-size:1.05rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl div b{font-family:var(--fd);font-size:1.05rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tl div small{font-size:.8rem;opacity:.9}
 .tl .c1{background:#1B3A6B}.tl .c2{background:#2E5C9E}.tl .c3{background:#6F93C9}.tl .c4{background:#C98A10}
 .pts{position:relative;height:44px;border-radius:8px;overflow:hidden;display:flex;gap:3px;margin-top:4px}
@@ -306,15 +204,15 @@ h1.page{font-family:"Anek Malayalam",sans-serif;font-weight:800;font-variation-s
 .passline span{position:absolute;top:2px;transform:translateX(-50%);font-size:.85rem;color:var(--red);font-weight:700;white-space:nowrap}
 .parts{margin:40px 0 0}
 .part{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:22px 0 18px;border-top:1px solid var(--line)}
-.part h3{margin:0;font-family:"Newsreader",serif;font-weight:600;font-size:1.5rem;line-height:1.2}
-.part h3 small{display:block;font-family:"Manjari",sans-serif;font-weight:400;font-size:.9rem;color:var(--muted);margin-top:6px;line-height:1.5}
+.part h3{margin:0;font-family:var(--fd);font-weight:600;font-size:1.5rem;line-height:1.2}
+.part h3 small{display:block;font-family:var(--fb);font-weight:400;font-size:.9rem;color:var(--muted);margin-top:6px;line-height:1.5}
 .part p{margin:0}
 .calc{margin:28px 0 0;padding:20px 24px 16px;background:var(--bg2);border-radius:12px}
 .calc b{display:block;margin-bottom:2px}
 .samples{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
 .paper{position:relative;border:1px solid var(--line);border-left:4px solid var(--green);border-radius:4px 10px 10px 4px;padding:22px 24px 20px;background:var(--bg)}
 .paper h3{margin:0 0 12px;font-size:1rem;color:var(--muted);font-weight:700}
-.paper .txt{font-family:"Newsreader",serif;font-size:1.18rem;line-height:1.65;white-space:pre-line;margin:0 0 12px}
+.paper .txt{font-family:var(--fd);font-size:1.18rem;line-height:1.65;white-space:pre-line;margin:0 0 12px}
 .tips{list-style:none;padding:0;margin:16px 0 0}
 .tips li{position:relative;padding:12px 0 10px 34px;border-top:1px solid var(--line)}
 .tips li::before{content:"";position:absolute;left:4px;top:19px;width:14px;height:8px;border-left:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:rotate(-45deg)}
@@ -322,23 +220,23 @@ h1.page{font-family:"Anek Malayalam",sans-serif;font-weight:800;font-variation-s
 h2.sec-h{margin-top:64px}
 
 
-.path .t small.gsub{display:block;font-family:"Manjari",sans-serif;font-style:normal;font-size:.9rem}
+.path .t small.gsub{display:block;font-family:var(--fb);font-style:normal;font-size:.9rem}
 .jump{display:flex;gap:8px;flex-wrap:wrap;margin:-12px 0 28px}
 .jump a{font-size:.9rem;text-decoration:none;color:var(--ink);background:var(--bg2);border-radius:6px;padding:6px 12px 3px}
 .jump a:hover{background:var(--tur-soft)}
-h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;font-size:1.35rem;margin:0 0 12px}
+h2.lh{font-family:var(--fh);font-size:1.35rem;margin:0 0 12px}
 .gram{margin:48px 0 0;padding:28px 28px 22px;border:1px solid var(--line);border-top:4px solid var(--green);border-radius:4px 4px 12px 12px}
 .glabel{margin:0 0 4px;color:var(--green);font-weight:700;font-size:.92rem}
-.gram h2{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 86;font-size:1.6rem;line-height:1.25;margin:0 0 10px}
+.gram h2{font-family:var(--fh);font-size:1.6rem;line-height:1.25;margin:0 0 10px}
 .gram p{margin:0 0 16px;max-width:40em}
 .gt{overflow-x:auto;margin-top:6px}
 .gt table{border-collapse:collapse;width:100%;min-width:420px}
 .gt th{text-align:left;font-size:.85rem;color:var(--muted);font-weight:400;padding:8px 12px 6px;border-bottom:2px solid var(--ink)}
-.gt td{padding:10px 12px 7px;border-bottom:1px solid var(--line);font-family:"Newsreader",Georgia,serif;font-size:1.08rem}
-.gt td.k{font-family:"Manjari",sans-serif;font-weight:700;font-size:.98rem;color:var(--green)}
+.gt td{padding:10px 12px 7px;border-bottom:1px solid var(--line);font-family:var(--fd);font-size:1.08rem}
+.gt td.k{font-family:var(--fb);font-weight:700;font-size:.98rem;color:var(--green)}
 .gt tr:nth-child(even) td{background:var(--bg2)}
 .qhead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.score{font-family:"Newsreader",serif;font-weight:600;font-size:1.15rem;color:var(--green)}
+.score{font-family:var(--fd);font-weight:600;font-size:1.15rem;color:var(--green)}
 .quiz .small{margin:0 0 6px}
 .small{font-size:.9rem;color:var(--muted)}
 .ex{padding:18px 0 12px;border-top:1px solid var(--line)}
@@ -346,7 +244,7 @@ h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;
 .inst{font-weight:400;color:var(--muted)}
 .fillrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .fs{font-size:1.3rem;line-height:1.6}
-.blank{font:inherit;font-family:"Newsreader",Georgia,serif;font-size:1.2rem;width:9em;max-width:60vw;padding:4px 8px 2px;margin:0 4px;border:0;border-bottom:2px solid var(--tur);background:var(--tur-soft);color:var(--ink);border-radius:4px 4px 0 0}
+.blank{font:inherit;font-family:var(--fd);font-size:1.2rem;width:9em;max-width:60vw;padding:4px 8px 2px;margin:0 4px;border:0;border-bottom:2px solid var(--tur);background:var(--tur-soft);color:var(--ink);border-radius:4px 4px 0 0}
 .blank:focus{outline:none;border-bottom-color:var(--green)}
 .blank.ok{border-bottom-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--bg))}
 .blank.no{border-bottom-color:var(--red);background:color-mix(in srgb,var(--red) 10%,var(--bg));text-decoration:line-through}
@@ -358,14 +256,14 @@ h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;
 .rowbtn{display:flex;gap:14px;align-items:center;margin-top:12px}
 .built{min-height:52px;border:1.5px dashed var(--line);border-radius:8px;padding:6px;display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-family:"Newsreader",Georgia,serif;font-size:1.12rem;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:6px;padding:6px 12px 4px;cursor:pointer}
+.chip{font-family:var(--fd);font-size:1.12rem;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:6px;padding:6px 12px 4px;cursor:pointer}
 .chip:hover:not([disabled]){border-color:var(--green)}
 .chip[disabled]{opacity:.3;cursor:default}
 .chip.in{background:var(--tur-soft);border-color:var(--tur)}
 .ex.is-ok .built{border-color:var(--ok);border-style:solid}
 .ex.is-no .built{border-color:var(--red);border-style:solid}
 .flash{margin:48px 0 0}
-.flash h2{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;font-size:1.35rem;margin:0 0 4px}
+.flash h2{font-family:var(--fh);font-size:1.35rem;margin:0 0 4px}
 .card{width:100%;min-height:200px;margin-top:14px;border-radius:14px;border:0;background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:28px;cursor:pointer;font:inherit;text-align:center}
 .card .front{font-size:clamp(1.6rem,5vw,2.4rem);line-height:1.2}
 .card.flipped{background:var(--tur-soft);color:var(--ink)}
@@ -379,25 +277,25 @@ h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;
 .steps{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:8px}
 .step{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:16px;align-items:center;padding:22px 24px;border-radius:12px;background:var(--bg2);text-decoration:none;color:var(--ink)}
 .step svg{grid-row:1 / span 2;width:34px;height:34px;color:var(--green)}
-.step b{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;font-size:1.25rem;line-height:1.3}
+.step b{font-family:var(--fh);font-size:1.25rem;line-height:1.3}
 .step span{color:var(--muted);font-size:.95rem}
 .step:hover{background:var(--tur-soft)}
 .glist{list-style:none;padding:0;margin:0}
 .glist a{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:14px 8px 10px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
 .glist a:hover{background:var(--bg2)}
-.glist .n{font-family:"Newsreader",serif;color:var(--tur-ink);font-weight:600;font-size:1.2rem;text-align:right}
+.glist .n{font-family:var(--fd);color:var(--tur-ink);font-weight:600;font-size:1.2rem;text-align:right}
 .glist b{display:block}
 .glist small{color:var(--muted)}
 .daylist{list-style:none;padding:0;margin:20px 0 0}
 .daylist li{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:16px 0 12px;border-top:1px solid var(--line)}
-.daylist .dn{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:"Newsreader",serif;font-weight:600;font-size:1.2rem}
+.daylist .dn{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;font-family:var(--fd);font-weight:600;font-size:1.2rem}
 .daylist .c1{background:#1B3A6B}.daylist .c2{background:#2E5C9E}.daylist .c3{background:#6F93C9}.daylist .c4{background:#C98A10}
 .daylist p{margin:2px 0 0;color:var(--muted)}
 .plan{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
 .pl{padding:16px 18px 12px;border-radius:10px;background:var(--green);color:#fff}
 .pl.a2{background:var(--tur-soft);color:var(--ink)}
 .pl .wk{display:block;font-size:.85rem;opacity:.85}
-.pl b{font-family:"Newsreader",serif;font-weight:600;font-size:1.1rem;line-height:1.3}
+.pl b{font-family:var(--fd);font-weight:600;font-size:1.1rem;line-height:1.3}
 .tips.x li::before{border:0;width:12px;height:12px;transform:none;top:18px;background:
   linear-gradient(45deg,transparent 44%,var(--red) 44%,var(--red) 56%,transparent 56%),linear-gradient(-45deg,transparent 44%,var(--red) 44%,var(--red) 56%,transparent 56%)}
 @media (max-width:900px){.plan{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}}
@@ -423,13 +321,13 @@ h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;
 .chat{display:flex;flex-direction:column;gap:12px;margin:8px 0 72px}
 .bub{max-width:80%;padding:14px 16px 10px;border-radius:16px;font-size:1.05rem}
 .bub.them{align-self:flex-start;background:var(--bg2);border-bottom-left-radius:4px}
-.bub.me{align-self:flex-end;background:var(--green);color:#fff;border-bottom-right-radius:4px;font-family:"Newsreader",Georgia,serif;font-size:1.2rem}
-.brow{display:flex;align-items:center;gap:12px;font-family:"Newsreader",Georgia,serif;font-size:1.25rem;line-height:1.35}
+.bub.me{align-self:flex-end;background:var(--green);color:#fff;border-bottom-right-radius:4px;font-family:var(--fd);font-size:1.2rem}
+.brow{display:flex;align-items:center;gap:12px;font-family:var(--fd);font-size:1.25rem;line-height:1.35}
 .brow .play.sm{background:var(--bg);flex:none}
 .tr{color:var(--muted);font-size:.95rem;margin-top:6px}
 .trbtn{background:none;border:0;padding:4px 0 0;font:inherit;font-size:.88rem;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .answers{display:flex;flex-direction:column;align-items:flex-end;gap:8px;margin-top:4px}
-.ans{max-width:86%;text-align:right;font-family:"Newsreader",Georgia,serif;font-size:1.15rem;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:14px 14px 4px 14px;padding:10px 16px 8px;cursor:pointer}
+.ans{max-width:86%;text-align:right;font-family:var(--fd);font-size:1.15rem;background:var(--bg);color:var(--ink);border:1.5px solid var(--line);border-radius:14px 14px 4px 14px;padding:10px 16px 8px;cursor:pointer}
 .ans:hover:not([disabled]){border-color:var(--green)}
 .ans[disabled]{cursor:default}
 .ans.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--bg));color:var(--ok);font-weight:600}
@@ -447,14 +345,14 @@ h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;
 .micres{font-size:.92rem;color:var(--muted)}
 .micres.ok{color:var(--ok)} .micres.mid{color:var(--tur-ink)} .micres.no{color:var(--red)}
 .tdone{border:1px solid var(--line);border-top:4px solid var(--tur);border-radius:12px;padding:20px 22px 16px}
-.tdone h2{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;margin:0 0 4px}
+.tdone h2{font-family:var(--fh);margin:0 0 4px}
 .said{list-style:none;padding:0;margin:8px 0 14px}
-.said li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-family:"Newsreader",Georgia,serif;font-size:1.12rem}
+.said li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-family:var(--fd);font-size:1.12rem}
 .tgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:64px}
 .tool{display:flex;flex-direction:column;gap:6px;padding:22px 20px 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink);transition:border-color .15s}
 .tool:hover{border-color:var(--green)}
 .tool svg{width:30px;height:30px;color:var(--green);margin-bottom:6px}
-.tool b{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;font-size:1.2rem;line-height:1.3}
+.tool b{font-family:var(--fh);font-size:1.2rem;line-height:1.3}
 .tool span{color:var(--muted);font-size:.92rem;line-height:1.5}
 .steps-sec{padding:56px 24px 64px}
 .practice1{margin:20px 0 0}
@@ -472,7 +370,7 @@ h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;
 .cgrid{display:grid;grid-template-columns:1fr;gap:18px;margin-bottom:8px}
 .cc{border:1px solid var(--line);border-radius:12px;padding:22px 24px 16px}
 .cnum{margin:0;color:var(--tur-ink);font-style:italic}
-.cc h3{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;font-size:1.4rem;line-height:1.3;margin:2px 0 14px}
+.cc h3{font-family:var(--fh);font-size:1.4rem;line-height:1.3;margin:2px 0 14px}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .cmp>div{padding:14px 16px 10px;border-radius:10px}
 .cmp .kl{background:var(--tur-soft)} .cmp .gr{background:var(--bg2)}
@@ -480,13 +378,13 @@ h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;
 .cmp p{margin:4px 0 0}
 .cdo{margin:14px 0 0}
 .self{padding:24px 24px 18px;border-radius:12px;background:var(--green);color:#fff;margin-bottom:8px}
-.self h2{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;margin:0 0 4px;font-size:1.4rem}
+.self h2{font-family:var(--fh);margin:0 0 4px;font-size:1.4rem}
 .self .small{color:rgba(255,255,255,.8)}
 .ptask{font-size:1.15rem;font-weight:700;margin:16px 0 6px}
 .pstart{font-size:1.3rem;margin:0 0 14px;line-height:1.5}
 .self .btn.sm{background:#fff;color:var(--green)}
 .self .btn.ghost2{background:rgba(255,255,255,.15);color:#fff}
-.tleft{font-family:"Newsreader",serif;font-size:1.3rem;font-weight:600}
+.tleft{font-family:var(--fd);font-size:1.3rem;font-weight:600}
 .pl.b1{background:var(--ink);color:var(--bg)}
 @media (max-width:900px){.tgrid{grid-template-columns:1fr 1fr}.fillers{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.tgrid,.fillers,.cmp{grid-template-columns:1fr}.bub{max-width:92%}.ans{max-width:96%}.spk-h{display:none}.spk-r{grid-template-columns:1fr 40px;row-gap:2px}.spk .bk{grid-column:1}.spk .st{grid-column:1}.spk .mn{grid-column:1}.spk-r .play{grid-column:2;grid-row:1 / span 3}.cc{padding:18px 16px 12px}}
@@ -496,10 +394,10 @@ h2.lh{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;
 .brand{color:var(--ink)!important}nav.links a{color:var(--muted)!important}nav.links a:hover,nav.links a[aria-current="page"]{color:var(--ink)!important}.crumb a{color:var(--muted)!important}.jump a{color:var(--ink)!important}.tool,.tcard,.step,.glist a,.path li a,.lv.a2{color:var(--ink)!important}.lv.a1{color:#fff!important}
 .fbform{display:flex;flex-direction:column;gap:16px;max-width:640px}.fbform label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:.95rem}.fbform textarea,.fbform input[type=text],.fbform input[type=email]{font:inherit;font-weight:400;font-size:1rem;padding:12px 14px 9px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}.fbform textarea:focus,.fbform input:focus{outline:none;border-color:var(--green)}.fbrow{display:grid;grid-template-columns:1fr 1fr;gap:16px}.fbrow label{min-width:0}.fbform input[type=text],.fbform input[type=email],.fbform textarea{width:100%}@media (max-width:640px){.fbrow{grid-template-columns:1fr}}.fbstatus{font-weight:700}.fbstatus.ok{color:var(--ok)}.fbstatus.no{color:var(--red)}
 .badge{display:none}.phead{grid-template-columns:1fr!important}.note>svg{display:none}.note{grid-template-columns:1fr!important}
-.node{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:1.15rem}
+.node{font-family:var(--fd);font-weight:600;font-size:1.15rem}
 .toollist{list-style:none;padding:0;margin:0 0 64px;border-top:2px solid var(--ink)}
 .toollist li{display:grid;grid-template-columns:200px 1fr;gap:20px;padding:16px 0 12px;border-bottom:1px solid var(--line)}
-.toollist a{font-family:"Anek Malayalam",sans-serif;font-variation-settings:"wdth" 88;font-weight:700;font-size:1.2rem;text-decoration:none;color:var(--ink)!important}
+.toollist a{font-family:var(--fh);font-weight:700;font-size:1.2rem;text-decoration:none;color:var(--ink)!important}
 .toollist a:hover{text-decoration:underline;text-underline-offset:4px}.toollist span{color:var(--muted)}
 @media (max-width:640px){.toollist li{grid-template-columns:1fr;gap:2px}}
 @media (max-width:480px){.toggle button{padding:5px 7px 2px;font-size:.76rem}.menubtn{padding:6px 9px 3px;font-size:.82rem}}
@@ -579,6 +477,254 @@ footer .brand{margin-bottom:8px}
   .levels{padding-top:8px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ================= 2026-12 playful theme ================= */
+:root{
+  --fh:'Baloo Chettan 2','Anek Malayalam',system-ui,sans-serif;
+  --fb:'Anek Malayalam','Noto Sans Malayalam',system-ui,sans-serif;
+  --fd:'Baloo Chettan 2',system-ui,sans-serif;
+  --bg:#FFFFFF; --bg2:#EBF1FF; --page:#F6F9FF; --ink:#13213D; --muted:#56637C; --line:#D3DDF0;
+  --green:#1B3A6B; --green2:#10264A; --edge:#0C1D3A; --on-green:#FFFFFF;
+  --tur:#FFB627; --tur-soft:#FFF0C7; --tur-ink:#774A00; --mango-edge:#C98400;
+  --red:#D93A41; --ok:#147D52; --water:#B9CDF2; --sky:#DCE8FF;
+  --der:#2B63D9; --die:#D93A41; --das:#147D52;
+}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]){
+  --bg:#13203A; --bg2:#1B2B4B; --page:#0D1730; --ink:#EAF0FB; --muted:#A6B3CC; --line:#2C3F63;
+  --green:#3D6FD0; --green2:#9DBBF2; --edge:#1D3A73; --tur:#FFC24D; --tur-soft:#3B3016; --tur-ink:#FFD88A; --mango-edge:#B57800;
+  --red:#F07A7F; --ok:#5CCB97; --der:#7FA6F5; --die:#F28A8F; --das:#5CCB97; } }
+:root[data-theme="dark"]{
+  --bg:#13203A; --bg2:#1B2B4B; --page:#0D1730; --ink:#EAF0FB; --muted:#A6B3CC; --line:#2C3F63;
+  --green:#3D6FD0; --green2:#9DBBF2; --edge:#1D3A73; --tur:#FFC24D; --tur-soft:#3B3016; --tur-ink:#FFD88A; --mango-edge:#B57800;
+  --red:#F07A7F; --ok:#5CCB97; --der:#7FA6F5; --die:#F28A8F; --das:#5CCB97; }
+
+body{background:var(--page);font-family:var(--fb);line-height:1.65}
+h1,h2,h3,.sec-h,h1.page,.hero h1,.lv h2,.feature h2,.gram h2,.quiz h2,.flash h2,.tdone h2,.self h2,.cc h3,h2.lh{font-family:var(--fh);font-weight:800;letter-spacing:0}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.1rem);line-height:1.12}
+h1.page{line-height:1.2}
+[lang="de"],.de,.g,.chip,.ans,.bub.me,.brow,.said li,.blank,.gt td,.paper .txt{font-style:normal}
+.phead .de,.path .t small,.brand small{font-style:normal!important}
+:focus-visible{outline:3px solid var(--tur);outline-offset:3px;border-radius:10px}
+
+/* header */
+header.top{background:color-mix(in srgb,var(--bg) 92%,transparent);border-bottom:2px solid var(--line)}
+.brand b{font-family:var(--fh);font-weight:800;font-size:1.2rem}
+.brand small{font-family:var(--fd);color:var(--muted);font-size:.85rem}
+.brand .mark{border-radius:10px}
+nav.links a{font-family:var(--fh);font-weight:600;font-size:1rem;border-bottom:3px solid transparent}
+nav.links a[aria-current="page"]{border-bottom-color:var(--tur)}
+.toggle{border-radius:999px;padding:4px;background:var(--bg2)}
+.toggle button{border-radius:999px;font-family:var(--fh);font-weight:600;padding:6px 13px 4px}
+.toggle button[aria-pressed="true"]{background:var(--green);color:#fff;box-shadow:none}
+
+/* buttons: chunky, pressable */
+.btn{font-family:var(--fh);font-weight:700;font-size:1.08rem;border-radius:16px;padding:13px 24px 10px;box-shadow:0 5px 0 var(--edge);transition:transform .08s,box-shadow .08s,background .15s;position:relative;top:0}
+.btn:hover{background:#244A86}
+.btn:active:not([disabled]){transform:translateY(4px);box-shadow:0 1px 0 var(--edge)}
+.btn.sm{border-radius:13px;box-shadow:0 4px 0 var(--edge)}
+.btn.ghost2{background:var(--bg);color:var(--ink);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.btn.ghost2:hover{background:var(--bg2)}
+.btn.ghost2:active:not([disabled]){box-shadow:0 1px 0 var(--line)}
+.btn.mango{background:var(--tur);color:#2A1A00;box-shadow:0 5px 0 var(--mango-edge)}
+.btn.mango:hover{background:#FFC34D}
+a.btn.mango{color:#2A1A00!important}
+.link{font-family:var(--fh);font-weight:700;border-bottom:3px solid var(--tur)}
+.play{box-shadow:0 3px 0 var(--edge)}
+.play:active{transform:translateY(2px);box-shadow:0 1px 0 var(--edge)}
+.play.sm{box-shadow:0 3px 0 var(--line);border:2px solid var(--line)}
+
+/* hero */
+.wrap.hero{padding-top:40px;padding-bottom:56px}
+.hero .sub{color:var(--muted)}
+.hero .cta{gap:22px}
+.art svg{filter:drop-shadow(0 6px 0 var(--line))}
+.demo{border:2px solid var(--line);border-left:2px solid var(--line);border-radius:20px 20px 20px 6px;box-shadow:0 5px 0 var(--line);background:var(--bg);padding:16px 18px}
+.demo .g{font-family:var(--fd);font-weight:700;font-size:1.75rem}
+.demo .next{font-family:var(--fh);font-weight:600;text-decoration:none;color:var(--green);border-bottom:2px dotted currentColor;padding:2px 0}
+
+/* levels */
+.lv{border-radius:28px 28px 28px 10px;box-shadow:0 7px 0 var(--edge);transition:transform .12s,box-shadow .12s}
+.lv.a2{box-shadow:0 7px 0 var(--mango-edge);background:var(--tur);color:#2A1A00}
+.lv:hover{transform:translateY(-3px);box-shadow:0 10px 0 var(--edge)}
+.lv.a2:hover{box-shadow:0 10px 0 var(--mango-edge)}
+.lv .big{font-family:var(--fd);font-weight:800;font-size:6rem;letter-spacing:-.02em}
+.lv.a1 .big{color:var(--tur)}
+.lv .go{font-family:var(--fh);background:rgba(255,255,255,.16);align-self:flex-start;padding:6px 14px 3px;border-radius:999px}
+.lv.a2 .go{background:rgba(42,26,0,.1)}
+.lv .deco{display:none}
+
+/* games strip on home */
+.wrap.gamestrip{padding-top:8px;padding-bottom:64px}
+.wrap.levels{padding-bottom:64px}
+.gamestrip .sec-h{margin:0 0 6px}
+.gtiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:22px}
+.gtile{display:flex;flex-direction:column;gap:4px;padding:18px 18px 16px;border-radius:22px;text-decoration:none;color:var(--ink)!important;background:var(--bg);border:2px solid var(--line);box-shadow:0 5px 0 var(--line);transition:transform .1s,box-shadow .1s}
+.gtile:hover{transform:translateY(-2px);box-shadow:0 7px 0 var(--line)}
+.gtile:active{transform:translateY(3px);box-shadow:0 2px 0 var(--line)}
+.gtile svg{width:64px;height:64px;margin-bottom:6px}
+.gtile b{font-family:var(--fh);font-weight:800;font-size:1.15rem;line-height:1.25}
+.gtile span{color:var(--muted);font-size:.93rem;line-height:1.45}
+
+/* tools list */
+.toollist{border-top:0}
+.toollist li{border-bottom:2px dashed var(--line);padding:16px 0 12px}
+.toollist a{font-family:var(--fh);font-weight:800}
+
+/* feature: verb at the end */
+.feature{background:var(--green);color:#fff;border-radius:36px 36px 0 0}
+.feature h2{color:#fff}
+.feature p{color:rgba(255,255,255,.82)}
+.sent-l{color:rgba(255,255,255,.75)!important}
+.sent span{border:2px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;border-radius:12px;font-family:var(--fd);font-weight:600}
+.sent span.v{background:var(--tur);border-color:var(--tur);color:#2A1A00;box-shadow:0 4px 0 var(--mango-edge)}
+.feature + footer,footer{margin-top:0}
+
+/* page parts */
+.crumb a{font-family:var(--fh);font-weight:600}
+.progress{height:12px;border-radius:999px;background:var(--bg2);border:2px solid var(--line)}
+.progress i{border-radius:999px;background:var(--tur)}
+.path::before{width:4px;left:26px;border-radius:2px;background:repeating-linear-gradient(to bottom,var(--line) 0 10px,transparent 10px 18px)}
+.node{border:2.5px solid var(--line);box-shadow:0 4px 0 var(--line);font-family:var(--fd);font-weight:800;font-size:1.2rem}
+.path .ok .node{background:var(--ok);border-color:var(--ok);box-shadow:0 4px 0 #0E5E3D}
+.path li a{border-radius:18px}
+.path .t small{font-family:var(--fd)}
+.ph{border-bottom:2px dashed var(--line)}
+.ph .g{font-family:var(--fd);font-weight:700}
+.note{border-radius:20px 20px 20px 6px;border:2px solid #F3D48A}
+.quiz,.gram,.cc,.share,.tdone,.tcard,.tool,.paper{border:2px solid var(--line);border-radius:22px;background:var(--bg)}
+.gram{border-top:6px solid var(--green)}
+.tdone{border-top:6px solid var(--tur)}
+.q,.ex{border-top:2px dashed var(--line)}
+.opt,.chip,.ans{border:2px solid var(--line);border-radius:14px;box-shadow:0 3px 0 var(--line);transition:transform .08s,box-shadow .08s,border-color .12s}
+.opt:active:not([disabled]),.chip:active:not([disabled]),.ans:active:not([disabled]){transform:translateY(2px);box-shadow:0 1px 0 var(--line)}
+.chip{font-family:var(--fd);font-weight:600}
+.chip.in{box-shadow:0 3px 0 var(--mango-edge);border-color:var(--tur)}
+.opt.right,.ans.right{box-shadow:0 3px 0 var(--ok);animation:pop .35s ease-out}
+.opt.wrong,.ans.wrong{box-shadow:0 3px 0 var(--red);animation:shake .35s}
+.built{border:2px dashed var(--line);border-radius:14px}
+.blank{border-radius:10px 10px 0 0;border-bottom-width:3px;font-family:var(--fd)}
+.card{border-radius:26px;box-shadow:0 7px 0 var(--edge);font-family:var(--fd)}
+.card.flipped{box-shadow:0 7px 0 var(--mango-edge)}
+.card .front{font-weight:700}
+.bub{border-radius:22px}
+.bub.them{border:2px solid var(--line);background:var(--bg)}
+.bub.me{font-family:var(--fd);font-weight:600}
+.self{border-radius:26px;box-shadow:0 6px 0 var(--edge)}
+.step{border-radius:22px;border:2px solid var(--line);background:var(--bg)}
+.jump a{border-radius:999px;font-family:var(--fh);font-weight:600;border:2px solid var(--line);background:var(--bg)}
+.shb{border-radius:12px;font-family:var(--fh);font-weight:600}
+.speed{border-radius:999px}.speed button{border-radius:999px}
+.speed button[aria-pressed="true"]{background:var(--green);color:#fff;box-shadow:none}
+.score{font-family:var(--fd);font-weight:800}
+
+/* footer */
+footer{background:var(--green2);color:#C9D6EE}
+@media (prefers-color-scheme:dark){ :root:not([data-theme="light"]) footer{background:#0A1226} }
+:root[data-theme="dark"] footer{background:#0A1226}
+footer .small{color:#C9D6EE}
+.flinks a{color:#FFFFFF!important;font-family:var(--fh);font-weight:600}
+
+/* phone tab bar */
+@media (max-width:860px){
+  .tabbar{border-top:2px solid var(--line);background:color-mix(in srgb,var(--bg) 96%,transparent)}
+  .tabbar a,.tabbar button{font-family:var(--fh);font-weight:600;font-size:.74rem}
+  .tabbar [aria-current="page"] svg,body.menu-open .tabbar #tabmenu svg{background:var(--tur);color:#2A1A00;border-radius:999px;padding:3px 12px;width:46px;height:28px;box-sizing:border-box}
+  .langbtn{border-radius:999px;border:2px solid var(--line);font-family:var(--fh);font-weight:600}
+  .sheet{border:2px solid var(--line)!important;border-radius:22px!important}
+  .gtiles{grid-template-columns:1fr 1fr;gap:12px}
+  .gtile{padding:14px 14px 12px;border-radius:18px}
+  .gtile svg{width:52px;height:52px}
+  .feature{border-radius:28px 28px 0 0}
+}
+@media (max-width:640px){ .lv .big{font-size:4.6rem} }
+
+/* motion: one welcome moment + answer feedback */
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(1.07)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@keyframes bubbleIn{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{transform:scale(1)}}
+@keyframes wave{0%,100%{transform:rotate(0)}30%{transform:rotate(-9deg)}60%{transform:rotate(4deg)}}
+.art .bubble{transform-box:view-box;transform-origin:96px 116px;animation:bubbleIn .55s .35s both cubic-bezier(.3,1.4,.6,1)}
+.art .trunk{transform-box:view-box;transform-origin:168px 214px;animation:wave 1.1s .5s 2 ease-in-out}
+@media (prefers-reduced-motion:reduce){.art .bubble,.art .trunk,.opt.right,.opt.wrong,.ans.right,.ans.wrong,.g-anim{animation:none!important}.btn,.lv,.gtile{transition:none}}
+
+/* games */
+.ghead{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin:22px 0 8px}
+.ghead .mascot{width:96px}
+.gtiles.two{grid-template-columns:1fr 1fr}
+.gbox{background:var(--bg);border:2px solid var(--line);border-radius:26px;box-shadow:0 6px 0 var(--line);padding:22px 22px 18px;margin-top:22px;text-align:center}
+.gintro .mascot,.gend .mascot{width:120px;display:block;margin:0 auto 4px}
+.gintro .lead{margin:10px auto 18px;max-width:30em}
+.gbest{font-family:var(--fh);font-weight:700;color:var(--tur-ink);margin:0 0 16px}
+.gend h2{font-size:2rem;margin:0}
+.gbig{font-family:var(--fd);font-weight:800;font-size:2.6rem;line-height:1.1;margin:6px 0 2px;color:var(--green)}
+.gtip{margin:18px 0 0}
+.gdots{display:flex;justify-content:center;gap:6px;list-style:none;padding:0;margin:0 0 16px}
+.gdots li{width:12px;height:12px;border-radius:50%;background:var(--bg2);border:2px solid var(--line)}
+.gdots li.cur{border-color:var(--green);background:var(--bg)}
+.gdots li.ok{background:var(--ok);border-color:var(--ok)}
+.gdots li.no{background:var(--red);border-color:var(--red)}
+.timer{height:10px;border-radius:999px;background:var(--bg2);overflow:hidden;margin:0 auto 18px;max-width:420px}
+.timer i{display:block;height:100%;background:var(--tur);transform-origin:left;animation:tdown linear forwards}
+.timer.stop i{animation:none;width:0}
+@keyframes tdown{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.gword{font-family:var(--fd);font-weight:800;font-size:clamp(2.4rem,9vw,3.6rem);line-height:1.1;margin:6px 0 2px;color:var(--ink)}
+.gword.sm{font-size:2rem;min-height:2.2rem}
+.gmean{color:var(--muted);margin:0 0 18px;min-height:1.6em}
+.c-der{color:var(--der)}.c-die{color:var(--die)}.c-das{color:var(--das)}
+.artrow{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:460px;margin:0 auto}
+.artbtn{font-family:var(--fd);font-weight:800;font-size:1.6rem;color:#fff;border:0;border-radius:18px;padding:16px 0 12px;cursor:pointer;transition:transform .08s,box-shadow .08s}
+.artbtn.a-der{background:#2B63D9;box-shadow:0 5px 0 #1A3F92}
+.artbtn.a-die{background:#D93A41;box-shadow:0 5px 0 #96242A}
+.artbtn.a-das{background:#147D52;box-shadow:0 5px 0 #0E5E3D}
+.artbtn:active:not([disabled]){transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.3)}
+.artbtn[disabled]{cursor:default;opacity:.35}
+.artbtn.g-ok{opacity:1;animation:pop .35s}
+.artbtn.g-no{opacity:1;animation:shake .35s;outline:4px solid var(--ink);outline-offset:2px}
+.gfb{min-height:1.8em;margin:16px 0 12px;font-size:1.05rem}
+.okc{color:var(--ok)}.noc{color:var(--red)}
+.gstat{display:flex;justify-content:space-between;font-family:var(--fh);font-weight:600;color:var(--muted);margin:0 0 14px}
+.gstat b{color:var(--ink)}
+.memgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;perspective:900px}
+.mcard{position:relative;aspect-ratio:3/4;border:0;padding:0;background:none;cursor:pointer;transform-style:preserve-3d;transition:transform .35s;font:inherit}
+.mcard .mback,.mcard .mface{position:absolute;inset:0;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;display:grid;place-items:center;padding:6px}
+.mcard .mback{background:var(--green) radial-gradient(circle at 50% 50%,var(--tur) 0 14%,transparent 15%);box-shadow:0 4px 0 var(--edge);background-size:100% 100%}
+.mcard .mback::after{content:"";position:absolute;inset:8px;border:2px dashed rgba(255,255,255,.3);border-radius:10px}
+.mcard .mface{background:var(--bg);border:2px solid var(--line);box-shadow:0 4px 0 var(--line);transform:rotateY(180deg);font-size:.98rem;line-height:1.25;color:var(--ink);overflow-wrap:anywhere}
+.mcard .mface.de{font-family:var(--fd);font-weight:700;font-size:1.05rem;color:var(--green)}
+.mcard.open{transform:rotateY(180deg)}
+.mcard.got .mface{border-color:var(--ok);box-shadow:0 4px 0 var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--bg))}
+.mcard.miss .mface{border-color:var(--red);box-shadow:0 4px 0 var(--red)}
+.sbuilt{min-height:66px;border:2.5px dashed var(--line);border-radius:18px;padding:10px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:0 0 14px}
+.sbuilt.ok{border-style:solid;border-color:var(--ok);background:color-mix(in srgb,var(--ok) 8%,var(--bg))}
+.sbuilt.no{border-style:solid;border-color:var(--red);background:color-mix(in srgb,var(--red) 7%,var(--bg))}
+.sph{color:var(--muted);font-size:1.4rem}
+.spool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;min-height:56px}
+.schip{font-family:var(--fd);font-weight:700;font-size:1.25rem;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:14px;box-shadow:0 4px 0 var(--line);padding:9px 16px 6px;cursor:pointer;transition:transform .08s,box-shadow .08s}
+.schip:active:not([disabled]){transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+.schip.in{background:var(--tur-soft);border-color:var(--tur);box-shadow:0 4px 0 var(--mango-edge)}
+.spool .schip[disabled]{opacity:.25;cursor:default}
+.sbuilt .schip[disabled]{cursor:default}
+.gcheck{margin-top:6px}
+.play.bigplay{width:96px;height:96px;margin:6px auto 12px;display:grid;box-shadow:0 6px 0 var(--edge)}
+.play.bigplay svg{width:40px;height:40px}
+.hopts{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:520px;margin:8px auto 0}
+.hopt{font:inherit;font-size:1.08rem;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:16px;box-shadow:0 4px 0 var(--line);padding:14px 10px 11px;cursor:pointer;min-height:60px;transition:transform .08s,box-shadow .08s}
+.hopt:active:not([disabled]){transform:translateY(3px);box-shadow:0 1px 0 var(--line)}
+.hopt[disabled]{cursor:default}
+.hopt.g-ok{border-color:var(--ok);box-shadow:0 4px 0 var(--ok);color:var(--ok);font-weight:700;animation:pop .35s}
+.hopt.g-no{border-color:var(--red);box-shadow:0 4px 0 var(--red);color:var(--red);animation:shake .35s}
+.gwarn{background:var(--tur-soft);color:var(--tur-ink);border-radius:14px;padding:10px 14px 8px;margin:0 0 12px}
+.gend{animation:pop .45s}
+@media (max-width:640px){
+  .gbox{padding:18px 14px 16px;border-radius:22px}
+  .ghead{grid-template-columns:72px 1fr;gap:12px}.ghead .mascot{width:72px}
+  .gtiles.two{grid-template-columns:1fr 1fr}
+  .memgrid{grid-template-columns:repeat(3,1fr);gap:8px}
+  .mcard .mface{font-size:.9rem}.mcard .mface.de{font-size:.98rem}
+  .hopts{grid-template-columns:1fr}
+  .artbtn{font-size:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){.mcard{transition:none}.timer i{animation-name:tdown}.artbtn.g-ok,.artbtn.g-no,.hopt.g-ok,.hopt.g-no,.gend{animation:none}}
 </style>
 </head>
 <body>
@@ -603,7 +749,7 @@ footer .brand{margin-bottom:8px}
 <footer><div class="wrap row">
   <div style="max-width:36em"><p id="foot" style="margin:0"></p><p class="novoice" id="novoice"></p>
     <p class="flinks"><a href="#feedback">Feedback</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p></div>
-  <p style="margin:0" class="small">Updated 31.10.2026</p>
+  <p style="margin:0" class="small">Updated 30.11.2026</p>
 </div></footer>
 
 <script>const EN_MAP = {"Mistake kando? Puthiya topic veno? Ivide ezhuthoo. Malayalam, Manglish, English, German: enthum ok.": "Found a mistake? Want a new topic? Write here. Malayalam, Manglish, English or German, all fine.", "Email (reply venamenkil maathram)": "Email (only if you want a reply)", "Thanks! Feedback kitti.": "Thanks! Feedback received.", "Send aayilla. Kurach kazhinj veendum try cheyyu.": "Sending failed. Please try again a little later.", "Send cheyyumbol ningalude message ee site nte host aaya Netlify yil save aakum. Details: ": "When you send this, your message is stored at Netlify, the host of this site. Details: ", "DW ‘Nicos Weg’: Deutsche Welle nte free video course, A1 muthal B1 vare. Natives nte real voice kelkkaan ettavum nallath.": "DW ‘Nicos Weg’: Deutsche Welle’s free video course from A1 to B1. The best way to hear real native voices.", "Engane padikkaam": "How to learn", "Natives nod pedi illaathe German.": "German with natives, without fear.", "Bakery il order cheyyaanum doctor nte office lekk phone vilikkaanum pedi venda. Oro sentence um Malayalathil explain cheythittund, kett practice cheyyaam.": "No more fear when ordering at the bakery or phoning the doctor’s office. Every sentence is explained, and you can listen and practise.", "A1 thudangaam": "Start A1", "Engane padikkanam?": "How should I learn?", "Next word": "Next word", "Zero il ninn": "From zero", "Next step": "Next step", "German grammar Malayaalikk athra strange alla.": "German word order, made simple.", "weil, dass, wenn kazhinjaal German il verb sentence nte avasaanam pokum. English vazhi padikkunnavarkk ith confusing aan. Nammal Malayalathil ennum ingane aan samsaarikkunnath.": "After weil, dass and wenn, the German verb moves to the end of the sentence. In English the verb stays in the middle, so this takes practice.", "Ivide oro rule um namukk ariyaavunna onnumaayi compare cheythaan explain cheyyunnath.": "Every rule here is explained by comparing it with English, followed by exercises.", "Malayalam": "Example", "Exam nu munp ariyendath": "What to know before the exam", "Samayam, marks, oro part ilum enth chodikkum, model answers.": "Time, marks, what each part asks, model answers.", "Order il padikkuka. Oro lesson ilum words, grammar, exercises, flashcards und.": "Learn in order. Every lesson has words, grammar, exercises and flashcards.", "Ella lessons um kazhinjo? Exam pattern um pass aavaanulla tips um nokkaam.": "Finished all lessons? Look at the exam pattern and tips to pass.", "Pronunciation": "Pronunciation", "Meaning": "Meaning", "Listen": "Listen", "Correct!": "Correct!", "Thetti. Correct answer: ": "Wrong. Correct answer: ", "Blank fill cheyyuka": "Fill in the blank", "Words tap cheythu sentence undaakkuka": "Tap the words to build the sentence", "ä, ö, ü, ß keyboard il illenkil ae, oe, ue, ss ezhuthaam.": "No ä, ö, ü, ß on your keyboard? Type ae, oe, ue, ss instead.", "Card il tap cheythaal meaning kaanaam. Ariyaathava veendum varum.": "Tap the card to see the meaning. Cards you don’t know come back.", "Ariyaam": "I know it", "Veendum": "Again", "Ellam kazhinju! Restart cheyyaam.": "All done! You can restart.", "left": "left", "Tap cheyyu": "Tap", "Written exam samayam (break illa)": "Written exam time (no break)", "100 points engane split cheyyunnu": "How the 100 points are split", "Oro part um": "Each part", "Pass aavaan": "To pass", "Ella grammar topics um oridath. Topic il click cheythaal aa lesson thurakkum.": "All grammar topics in one place. Click a topic to open its lesson.", "Ee browser il German voice illa. Chrome or Safari try cheyyu.": "This browser has no German voice. Try Chrome or Safari.", "Berlin il ninn, Malayaleekalkk vendi. Free aan, login venda, ads illa. Ethra per visit cheyyunnu enn maathram cookies illaathe count cheyyunnund.": "Made in Berlin. Free, no login, no ads. Visits are counted without cookies, nothing else.", "Oru conversation try cheyyu": "Try a conversation", "Natives ne face cheyyaanulla tools": "Tools for facing native speakers", "Lessons il words um grammar um. Baakki ellam real life nu vendi.": "Words and grammar are in the lessons. Everything else is for real life.", "Ee level ile words real conversations il use cheythu nokkoo.": "Use the words from this level in real conversations.", "Meaning kaanikkoo": "Show meaning", "Ningal": "You", "Veendum try cheyyu": "Try again", "Ini urakke parayoo": "Now say it out loud", "Kettath": "Heard", "Speaking check Chrome / Edge il maathrame work cheyyu. Mic illenkilum urakke paranj practice cheyyuka.": "The speaking check only works in Chrome or Edge. Without a mic, still say it out loud to practise.", "Mic access kittiyilla. Browser settings il mic allow cheyyu.": "No mic access. Allow the microphone in your browser settings.", "Kelkkunnu...": "Listening...", "Conversation kazhinju!": "Conversation finished!", "Ee conversation il ningal paranjath:": "What you said in this conversation:", "Veendum cheyyaam": "Do it again", "Adutha situation": "Next situation", "Oro situation ilum native aadyam samsaarikkum. Ningal reply thiranjedukkuka. Thettiyaal enthukond enn paranju tharum. Shariyaayaal urakke paranj check cheyyaam.": "In every situation the native speaker talks first. You choose a reply. If it’s wrong, you’ll see why. If it’s right, say it out loud and check it.", "Textbook German um natives samsaarikkunna German um onnalla. Ivide randu tools: manassilaakaathappol rakshappedaanulla sentences, natives nte short forms.": "Textbook German and the German natives speak are not the same. Two tools here: sentences that save you when you don’t understand, and the short forms natives use.", "Rescue sentences: manassilaayillenkil": "Rescue sentences: when you don’t understand", "Confidence ennaal ellam manassilaavuka ennalla. Manassilaakaathappol enth parayanam enn ariyuka ennaan. Iva kaanaathe padikkuka.": "Confidence doesn’t mean understanding everything. It means knowing what to say when you don’t. Learn these by heart.", "Samayam kittaan: fillers": "Buying time: fillers", "Natives sharikkum parayunnath": "What natives really say", "Book il onnu, street il veronnu. Iva kett parichayamaakkuka, pinne quiz cheyyuka.": "One thing in the book, another on the street. Listen until they sound familiar, then do the quiz.", "Natives parayunnath": "What natives say", "Words maathram arinjaal poraa. Germans engane chinthikkunnu, enth expect cheyyunnu enn arinjaal conversation il surprise undaavilla.": "Knowing words is not enough. If you know how Germans think and what they expect, conversations won’t surprise you.", "Kerala yil": "In many places", "Germany il": "In Germany", "Athukond": "So", "Divasavum 10 minute. Padicha lessons il ninn random exercises, pinne German il swayam samsaarikkaan oru task.": "10 minutes a day. Random exercises from lessons you’ve done, plus one task to talk to yourself in German.", "Puthiya 10": "New 10", "Self-talk: German il chinthikkaan": "Self-talk: thinking in German", "Malayalam il chinthich translate cheyyunnath slow aan. Divasavum 2 minute swayam German il samsaarikkuka: urakke, aarum kelkkenda. Mistakes kuzhappamilla.": "Thinking in English and translating is slow. Talk to yourself in German for 2 minutes a day, out loud, with nobody listening. Mistakes are fine.", "Vere task": "Another task", "Ingane thudangaam": "Start like this", "Super! Adutha task?": "Done! Next task?", "du or Sie: randu tharam ‘you’": "du or Sie: two kinds of ‘you’", "German il ‘you’ parayaan randu vazhi und. Sie nammude ‘thaankal / ningal’ pole: office, shop, doctor, ariyaatha aalukal. du nammude ‘nee’ pole: friends, family, kuttikal, classmates. Doubt undenkil Sie use cheyyuka. Sie eppozhum capital S il ezhuthanam.": "German has two ways to say ‘you’. Sie is the polite ‘you’: office, shop, doctor, people you don’t know. du is the friendly ‘you’: friends, family, children, classmates. When in doubt, use Sie. Sie is always written with a capital S.", "Name chodikkaan": "To ask a name", "Tschüss friends nodum family yodum maathram. Office ilum shop ilum Auf Wiedersehen parayuka. Germany il shop il kayarumbol ‘Hallo’ allenkil ‘Guten Tag’ parayunnath normal aan.": "Tschüss only with friends and family. In offices and shops say Auf Wiedersehen. In Germany it’s normal to say ‘Hallo’ or ‘Guten Tag’ when you walk into a shop.", "Raathri bye parayumbol?": "Saying bye at night?", "Shop ile aalod ‘How are you?’": "‘How are you?’ to the person in a shop", "German letters English pole vaayikkaruth": "Don’t read German letters like English", "German il ezhuthunnath pole thanne vaayikkum, Malayalam pole. Pakshe chila letters nte sound English il ninn different aan. Ee table padichaal eth puthiya word um vaayikkaam.": "German is mostly read exactly the way it’s written. But some letters sound different from English. Learn this table and you can read any new word.", "va": "va", "fa": "fa", "ts": "ts", "ya": "ya", "sh": "sh", "ai": "ai", "ee": "ee", "oy": "oy", "sht / shp": "sht / shp", "‘ee’ paranj chund round aakkuka": "say ‘ee’ with rounded lips", "‘ay’ paranj chund round aakkuka": "say ‘ay’ with rounded lips", "Germany il phone il name parayumbozhum office il form fill cheyyumbozhum spelling chodikkum: ‘Wie schreibt man das?’. Swantham perum street name um German letters il spell cheythu practice cheyyuka. Eg: Anu = aa, en, oo.": "In Germany people ask for spelling on the phone and at offices: ‘Wie schreibt man das?’. Practise spelling your name and street in German letters. Example: Anu = aa, en, oo.", "German il W engane parayum?": "How do you say W in German?", "vay": "vay", "double-u": "double-u", "Vater ile V nte sound?": "The sound of V in Vater?", "Liebe yile ie?": "The ie in Liebe?", "Zeit ile Z?": "The Z in Zeit?", "s": "s", "Numbers 0 muthal 100 vare": "Numbers 0 to 100", "21 muthal: aadyam otta, pinne paththu": "From 21: first the ones, then the tens", "English il twenty-one. German il ‘one and twenty’: einundzwanzig. Aadyam last digit, pinne und, pinne tens. Phone number um price um kelkkumbol ith shraddhikkanam, 34 um 43 um mix aavaan eluppamaan.": "In English it’s twenty-one. In German it’s ‘one and twenty’: einundzwanzig. First the last digit, then und, then the tens. Watch for this with phone numbers and prices; 34 and 43 are easy to mix up.", "Ingane polikkaam": "Break it down like this", "Shraddhikkenda 3 exceptions: sechzehn (s illa), siebzehn (en illa), dreißig (z nu pakaram ß). Natives vegathil price um phone number um parayumbol 34 um 43 um mix aavaam. Doubt undenkil chodikkoo: ‘Vierunddreißig?’": "3 exceptions to watch: sechzehn (no s), siebzehn (no en), dreißig (ß instead of z). When natives say prices and phone numbers fast, 34 and 43 get mixed up. If in doubt, ask: ‘Vierunddreißig?’", "43 German il?": "43 in German?", "English ile what, where, who pole German il W il thudangunna question words und. Question word aadyam, verb randaamath: Woher kommst du? Wo wohnst du?": "Like what, where and who in English, German has question words starting with W. Question word first, verb second: Woher kommst du? Wo wohnst du?", "Aaru?": "Wer ist das?", "Enth?": "Was machst du?", "Evide?": "Wo wohnst du?", "Evide ninn?": "Woher kommst du?", "Engane?": "Wie heißt du?", "Eppo?": "Wann kommst du?", "Ethra vayass?": "Wie alt bist du?", "Puthiya aalukale kaanumbol eppozhum varunnath ee 6 kaaryangalaan: name, age, evide ninn, evide thaamasam, languages, job / study. Oronninum oru sentence ready aakki vechaal aadya conversation il pedi venda.": "When you meet new people, the same 6 things always come up: name, age, where you’re from, where you live, languages, job or studies. Have one sentence ready for each and your first conversation will be easy.", "Evide ninn": "From where", "Eppo": "When", "Aaru": "Who", "Puthiya boss nod name chodikkaan?": "Asking your new boss’s name?", "mein / meine: ente": "mein / meine: my", "‘Ente’ enn parayaan mein. Noun die aanenkil allenkil plural aanenkil meine. ‘Ninte’ = dein / deine, same rule.": "To say ‘my’ use mein. If the noun is die or plural, use meine. ‘Your’ = dein / deine, same rule.", "ente": "my", "ninte": "your", "Malayalathil objects nu gender illa, German il und. Athukond oro noun um article od koodi padikkuka: der Vater, die Mutter. ‘Vater’ maathram padikkaruth.": "English nouns have no gender; German nouns do. So learn every noun with its article: der Vater, die Mutter. Don’t learn just ‘Vater’.", "Shop ilum restaurant ilum Ich will (I want) rude aayi thonnaam. Ich möchte aan polite. Object der aanenkil einen aakum (einen Kaffee). die, das maarilla (eine Cola, ein Wasser).": "In shops and restaurants ‘Ich will’ (I want) can sound rude. ‘Ich möchte’ is polite. If the object is der, it becomes einen (einen Kaffee). die and das don’t change (eine Cola, ein Wasser).", "Euro ye German il ‘oyro’ ennaan parayuka. Supermarket il price boards vaayich numbers practice cheyyaam.": "In German, Euro is pronounced ‘oyro’. Practise numbers by reading the price boards in the supermarket.", "Price chodikkaan?": "Asking the price?", "am, um, im: eppo?": "am, um, im: when?", "Day kk am, clock time nu um, month nu im. Moonnum ‘-nu’ / ‘-kku’ pole aan, pakshe eth upayogikkanam enn maarum.": "am for days, um for clock times, im for months. All three translate as ‘on / at / in’, but each one belongs to a different kind of time.", "halb neun = 8:30. German il ‘9 lekk pakuthi’ ennaan chinthikkunnath. Ith Mallus nu ettavum kooduthal thettunna onnaan. morgen = naale, Morgen (capital) = raavile.": "halb neun = 8:30. Germans think ‘half to 9’. English speakers get this wrong all the time. morgen = tomorrow, Morgen (capital) = morning.", "es gibt: ‘und’": "es gibt: there is", "Oru sthalath enthenkilum ‘und’ enn parayaan es gibt. es gibt kazhinj der word einen aakum. Illa enn parayaan kein: Es gibt keinen Balkon.": "To say something ‘is there’ in a place, use es gibt. After es gibt, der words become einen. To say ‘isn’t there’ use kein: Es gibt keinen Balkon.", "illa": "there isn’t", "Flat ads il ee short forms kaanaam: Zi. = Zimmer, NK = Nebenkosten (water, heating polulla extra cost), qm = square meter, WG = shared flat. Landlord ne vilikkumbol aadyam: ‘Ist die Wohnung noch frei?’": "Flat ads use these short forms: Zi. = Zimmer, NK = Nebenkosten (extra costs like water and heating), qm = square metres, WG = shared flat. When you call a landlord, first ask: ‘Ist die Wohnung noch frei?’", "Vaadaka (rent)": "Rent", "Normal verbs nu ending maarum: ich -e, du -st, er/sie -t, wir -en, ihr -t, sie/Sie -en. sein, haben irregular aan, kaanaathe padikkanam. Pinne ettavum important rule: main sentence il verb eppozhum second position il. Heute aadyam vannaal ich verb nu shesham pokum: Heute arbeite ich.": "Normal verbs change their ending: ich -e, du -st, er/sie -t, wir -en, ihr -t, sie/Sie -en. sein and haben are irregular, learn them by heart. And the most important rule: in a main sentence the verb is always in second position. If Heute comes first, ich goes after the verb: Heute arbeite ich.", "English il ‘Today I work’. German il ath thettaan: verb second aakanam. Heute arbeite ich. Ee oru rule shariyaayaal pakuthi mistakes pokum.": "In English it’s ‘Today I work’. In German that’s wrong: the verb must come second. Heute arbeite ich. Get this one rule right and half your mistakes are gone.", "Correct sentence?": "Correct sentence?", "Sentence nte subject Nominativ. Verb nte object (haben, möchten, kaufen ivaykk shesham) Akkusativ. Akkusativ il der words maathram maarum: der → den, ein → einen, kein → keinen. die, das, plural maarilla. ‘Illa’ enn noun nod parayaan kein, nicht alla.": "The subject of the sentence is Nominativ. The object of the verb (after haben, möchten, kaufen) is Akkusativ. In Akkusativ only der words change: der → den, ein → einen, kein → keinen. die, das and plural stay the same. To say ‘no’ with a noun, use kein, not nicht.", "Gender guess cheyyaan chila hints: -ung, -heit, -keit ending aanenkil mikkavaarum die. -chen aanenkil eppozhum das. Flashcards il der = blue, die = red, das = green enn color cheyyunnath help cheyyum.": "Hints for guessing the gender: words ending in -ung, -heit, -keit are almost always die. Words ending in -chen are always das. Colour your flashcards: der = blue, die = red, das = green.", "-chen ending word nte article?": "Article of a word ending in -chen?", "City yil, vazhi chodikkaam": "In the city: asking the way", "Vazhi parayumbozhum instructions kodukkumbozhum verb aadyam, pinne Sie: Gehen Sie geradeaus. Nehmen Sie den Bus. Polite aakkaan bitte cherkkaam. Pinne shraddhikkuka: vandiyil pokumbol fahren, nadann pokumbol gehen.": "When giving directions or instructions, the verb comes first, then Sie: Gehen Sie geradeaus. Nehmen Sie den Bus. Add bitte to be polite. And note: by vehicle it’s fahren, on foot it’s gehen.", "Go right": "Go right", "Take the S-Bahn": "Take the S-Bahn", "Go till the station": "Go up to the station", "Bus ne German il ‘bus’ (u like ‘put’) ennaan parayuka. Germany il ullavar: S-Bahn, U-Bahn announcements shraddhichu kelkkuka, nalla listening practice aan.": "In German ‘Bus’ is pronounced ‘bus’ (u as in ‘put’). If you live in Germany: listen to the S-Bahn and U-Bahn announcements, they’re good listening practice.", "Train il pokunnu:": "Going by train:", "können = can. können second position il, main verb (helfen, öffnen) sentence nte last il, original form il. Ithine ‘sentence bracket’ enn parayum. Question aakkaan können aadyam: Kannst du ...?": "können = can. können goes in second position, the main verb (helfen, öffnen) goes to the end in its basic form. This is called the ‘sentence bracket’. For a question, können comes first: Kannst du ...?", "Manassilaayillenkil ‘Können Sie das bitte wiederholen?’ chodikkuka. Germans ith normal aayi kaanum, aarum chirikkilla. Manassilaayi enn abhinayikkunnathaan pinne problem undaakkuka.": "If you didn’t understand, ask: ‘Können Sie das bitte wiederholen?’ Germans find this normal and nobody will laugh. Pretending you understood is what causes problems later.", "Politely help chodikkaan:": "Asking politely for help:", "Samsaarikkumbol past tense nu Germans Perfekt aan use cheyyunnath. haben allenkil sein second position il, Partizip sentence nte last il. Movement verbs (fahren, gehen, kommen, fliegen) pinne bleiben: sein. Baakki mikkathum haben. Regular verbs: ge + stem + t (gemacht). Irregular: ge + ... + en (gegessen), iva list aayi padikkanam.": "When speaking, Germans use Perfekt for the past. haben or sein goes in second position, the Partizip goes to the end. Movement verbs (fahren, gehen, kommen, fliegen) and bleiben take sein. Most others take haben. Regular verbs: ge + stem + t (gemacht). Irregular: ge + ... + en (gegessen); learn these as a list.", "Daily practice: oro raathriyum innu cheytha 3 kaaryangal Perfekt il ezhuthuka. Ich habe gearbeitet. Ich habe gekocht. Ich bin zum Supermarkt gegangen.": "Daily practice: every night, write 3 things you did today in Perfekt. Ich habe gearbeitet. Ich habe gekocht. Ich bin zum Supermarkt gegangen.", "können nte athe rule: modal verb second position il, main verb last il original form il. Meaning: müssen = must / venam, dürfen = allowed / aavaam, können = can / pattum, wollen = want / aagraham, sollen = should / aaro paranja kaaryam. ich um er um same form aan, -t illa.": "Same rule as können: the modal verb in second position, the main verb at the end in its basic form. Meanings: müssen = must, dürfen = be allowed, können = can, wollen = want, sollen = should / someone said so. ich and er have the same form, no -t.", "‘Ich will’ ennaal ‘I want’ aan, ‘I will’ alla. English ariyaavunnavarkk ith common mistake aan.": "‘Ich will’ means ‘I want’, not ‘I will’. A common mistake for people who know English.", "Ivide photo edukkaan paadilla:": "You’re not allowed to take photos here:", "Dativ = Malayalathile ‘-kku’, ‘-odu’": "Dativ: the ‘to / for / with’ case", "‘Kuttikk koduthu’, ‘ammayod paranju’: ee -kku / -odu pole aan Dativ. aus, bei, mit, nach, seit, von, zu kazhinjaal eppozhum Dativ. zu + dem = zum, zu + der = zur.": "‘I give the book to the child’: the child is in Dativ. Think of it as the ‘to / for / with’ case. After aus, bei, mit, nach, seit, von, zu it’s always Dativ. zu + dem = zum, zu + der = zur.", "Ee 7 prepositions oru song pole kaanaathe padikkuka: aus, bei, mit, nach, seit, von, zu. Ivaykk shesham Dativ, no exceptions.": "Learn these 7 prepositions by heart like a song: aus, bei, mit, nach, seit, von, zu. Dativ after all of them, no exceptions.", "Verb sentence nte last lekk": "The verb goes to the end", "weil (because), dass (that), wenn (if / when) kazhinjaal verb aa part nte last lekk pokum. Malayalathil verb ennum last aan: ‘sick aayathukond’. Athukond German il ith namukk natural aan. Comma marakkaruth.": "After weil (because), dass (that) and wenn (if / when), the verb goes to the end of that part: …, weil ich krank bin. English keeps the verb in the middle (‘because I am sick’), so say these sentences out loud until the order feels normal. Don’t forget the comma.", "Conversation il ‘Warum?’ (why) enn chodichaal weil il thudangi uthharam parayaam: ‘Weil ich hier arbeiten möchte.’ Natives ingane short aayi thanne reply cheyyum.": "If someone asks ‘Warum?’ (why), you can answer starting with weil: ‘Weil ich hier arbeiten möchte.’ Natives reply short like this too.", "‘if’ nu?": "For ‘if’?", "sein, haben ennivayude past nu Perfekt alla, war / hatte aan Germans saadhaarana parayunnath. Ich war krank (I was sick). Ich hatte keine Zeit (I had no time). Job parayumbol article venda: Ich bin Ingenieur. als cherthaal ‘aayi’: Ich arbeite als Koch.": "For the past of sein and haben, Germans usually say war / hatte, not Perfekt. Ich war krank (I was sick). Ich hatte keine Zeit (I had no time). No article with jobs: Ich bin Ingenieur. With als it means ‘as’: Ich arbeite als Koch.", "Spätschicht = evening shift, Nachtschicht = night shift. Germany il sick aanenkil raavile thanne work il call cheythu parayanam: ‘Ich bin krank und kann heute nicht kommen.’": "Spätschicht = evening shift, Nachtschicht = night shift. In Germany, if you’re sick, call work in the morning and say: ‘Ich bin krank und kann heute nicht kommen.’", "Doctor nte aduth": "At the doctor’s", "‘... muthal / ... aayi’ enn parayaan seit, athin shesham Dativ: seit drei Tagen (Tage alla, -n cherkkanam). Pain parayaan ... tut weh. Onnil kooduthal (plural) aanenkil ... tun weh.": "To say ‘since ...’ or ‘for ...’ use seit, followed by Dativ: seit drei Tagen (not Tage, add -n). For pain say ... tut weh. If it’s more than one (plural), ... tun weh.", "Germany il doctor appointment nu Doctolib polulla apps use cheyyaarund. Call cheyyumbol: ‘Ich möchte einen Termin, bitte.’": "In Germany people book doctor appointments with apps like Doctolib. On the phone say: ‘Ich möchte einen Termin, bitte.’", "Pani (fever)": "Fever", "Thalavedana": "Headache", "nach, in, zu: engott?": "nach, in, zu: where to?", "City kkum mikka countries num nach: nach Berlin, nach Indien. ‘die’ ulla countries nu in die: in die Schweiz, in die Türkei. Aalukalude aduthekkum places lekkum zu: zum Bahnhof, zur Arbeit, zu meiner Tante. Veettilekk = nach Hause.": "For cities and most countries use nach: nach Berlin, nach Indien. For countries with ‘die’ use in die: in die Schweiz, in die Türkei. To people and places use zu: zum Bahnhof, zur Arbeit, zu meiner Tante. Home = nach Hause.", "Station ilum train ilum announcements shraddhikkuka. Moonnu words mathi kaaryam manassilaavaan: Gleis (platform), Verspätung (late), fällt aus (cancel). Germany il ullavarkk ith daily free listening practice aan.": "Listen to announcements at the station and on the train. Three words are enough to follow: Gleis (platform), Verspätung (delay), fällt aus (cancelled). If you live in Germany, this is free listening practice every day.", "Train late aan": "The train is late", "Train cancel aayi": "The train is cancelled", "English ile -er pole German ilum -er: klein → kleiner. ‘-nekkaal / than’ = als. Same aanenkil so ... wie. Cheriya words il a, o, u palappozhum ä, ö, ü aakum: alt → älter. gut, gern, viel irregular aan.": "Like English -er, German adds -er: klein → kleiner. ‘than’ = als. If it’s the same, use so ... wie. In short words a, o, u often become ä, ö, ü: alt → älter. gut, gern and viel are irregular.", "Swantham ishtangale patti parayumbol lieber, am liebsten use cheyyuka: ‘Am liebsten esse ich Biryani.’ Small talk il ith dhaaraalam varum.": "When talking about what you like, use lieber and am liebsten: ‘Am liebsten esse ich Biryani.’ This comes up a lot in small talk.", "Plan cheyyumbol moonnu tharam sentences venam: suggest cheyyaan, yes parayaan, politely no paranj puthiya suggestion kodukkaan. Friends um colleagues um aayi meet cheyyumbol ellam ithaan.": "Making plans needs three kinds of sentences: suggesting, saying yes, and politely saying no with a new suggestion. That’s what meeting friends and colleagues is all about.", "Use": "Use", "Conversation il matte aalkkum chance kodukkuka: ‘Und du? Was meinst du?’ Germans nu direct aayi ‘no’ parayaan madiyilla. Athukond ningal ‘Leider kann ich nicht’ paranjaalum aarum offend aavilla.": "Give the other person a chance too: ‘Und du? Was meinst du?’ Germans have no problem saying a direct no, so nobody will be offended if you say ‘Leider kann ich nicht’.", "Suggest cheyyaan:": "To suggest something:", "Email ezhuthaam": "Writing emails", "Ella email num 4 parts: greeting, enthinaan ezhuthunnath, details, closing. Formal il Sie, Ihnen, Ihr (capital). Casual il du, dir, dein. Greeting nu shesham comma, adutha line small letter il thudanganam.": "Every email has 4 parts: greeting, why you’re writing, details, closing. Formal: Sie, Ihnen, Ihr (capital). Casual: du, dir, dein. After the greeting comes a comma, and the next line starts with a small letter.", "Email il chodicha ella kaaryathinum reply cheyyuka. Germans ith shraddhikkum. Greeting um closing um marakkaruth. Office letters nu (Behörde) eppozhum formal style.": "Reply to everything the email asks. Germans notice. Don’t forget the greeting and closing. Letters to offices (Behörde) are always formal.", "Ariyaatha office lekk email:": "Email to an office you don’t know:", "Bakery yil": "At the bakery", "Aadyathe shopping": "Your first shopping", "Hello! Entha vendath?": "Hello! What would you like?", "Germany il ingane short aayi parayunnath normal aan, rude alla.": "In Germany it’s normal to say it short like this, it’s not rude.", "‘Gib mir’ du-form command aan, bitte yum illa. Ariyaatha aalod ith rude aayi thonnum.": "‘Gib mir’ is a du-form command, and there’s no bitte. To a stranger this sounds rude.", "Shari, polite aan.": "Right, that’s polite.", "Vere enthenkilum?": "Anything else?", "‘Was?’ kaduppamaayi thonnaam. Manassilaayillenkil ‘Wie bitte?’ parayuka.": "‘Was?’ can sound harsh. If you didn’t understand, say ‘Wie bitte?’.", "‘Das war’s’ = that’s all. Natives eppozhum ith parayum.": "‘Das war’s’ = that’s all. Natives say this all the time.", "€3.20 aayi. Card o cash o?": "€3.20. Card or cash?", "Shari. Cheriya bakeries il chilappol cash maathrame edukkoo, athukond kurach cash kayyil vekkuka.": "Right. Small bakeries sometimes only take cash, so keep a little cash with you.", "Shari, otta word mathi.": "Right, one word is enough.", "Thanks. Nalloru divasam!": "Thanks. Have a nice day!", "Shop ile aalod du alla. ‘Ihnen auch’ parayuka.": "Not du with the person in a shop. Say ‘Ihnen auch’.", "Gleichfalls = same to you. Sie kkum du kkum pattum.": "Gleichfalls = same to you. Works with both Sie and du.", "Neighbour ne kaanumbol": "Meeting a neighbour", "Entha, sugamalle?": "Hey, all good?", "‘Na?’ oru quick hello aan. Cheriya reply mathi.": "‘Na?’ is a quick hello. A short reply is enough.", "Staircase il ‘Na, alles gut?’ oru greeting maathram. Long story parayaan ulla samayam alla.": "On the stairs ‘Na, alles gut?’ is just a greeting. It’s not the time for a long story.", "Try cheyyu! ‘Ja, alles gut!’ mathi. Neighbours nu ningal try cheyyunnath ishtamaakum.": "Try! ‘Ja, alles gut!’ is enough. Neighbours like it when you try.", "Innu nalla thanupp, alle?": "Pretty cold today, isn’t it?", "Weather aan Germany ile No. 1 small talk topic. Kerala paranjaal conversation thudarum.": "Weather is Germany’s number one small-talk topic. Mention where you’re from and the conversation keeps going.", "Shariyaan, pakshe oru sentence koodi cherthaal conversation aakum.": "Right, but add one more sentence and it becomes a conversation.", "Njaan Herr Schulz. Moonnaam nilayil aan thaamasam.": "I’m Mr Schulz. I live on the third floor.", "Surname maathram vilikkaruth. ‘Herr Schulz’ enn thanne parayanam.": "Don’t use only the surname. Say ‘Herr Schulz’.", "Enthenkilum venamenkil bell adichaal mathi.": "If you need anything, just ring the bell.", "Ok aan, pakshe ‘Vielen Dank, das ist nett!’ kooduthal warm aan.": "That’s ok, but ‘Vielen Dank, das ist nett!’ is warmer.", "Doctor nte office il call": "Calling the doctor’s office", "Appointment edukkaam": "Making an appointment", "Dr. Becker clinic, Müller samsaarikkunnu, good day.": "Dr Becker’s practice, Müller speaking, good day.", "Avar name paranju kazhinju. Germany il phone eduthaal aadyam swantham name parayum, ningalum angane cheyyuka.": "They already said their name. In Germany you say your own name first when you answer the phone, so do the same.", "‘Hier ist ...’ = this is ... (phone il).": "‘Hier ist ...’ = this is ... (on the phone).", "Enthaan problem?": "What’s the problem?", "Shari, pakshe enth problem, ethra divasam enn koodi paranjaal avarkk eluppamaan.": "Right, but say what the problem is and for how many days, it makes it easier for them.", "Munp ivide vannittundo?": "Have you been here before?", "Shari. Puthiya patient aanenkil ‘Nein, zum ersten Mal’ parayuka.": "Right. If you’re a new patient say ‘Nein, zum ersten Mal’.", "Naale 10:15, ok aano?": "Tomorrow at 10:15, ok?", "Time maattaan chodikkunnath Germany il normal aan.": "Asking to change the time is normal in Germany.", "Formal call il Tschüss pattilla. Pinne insurance card ne patti avar iniyum parayum, udane cut cheyyaruth.": "Tschüss doesn’t fit a formal call. And they still want to tell you about the insurance card, so don’t hang up yet.", "Shari. Insurance card konduvaranam.": "Ok. Bring your insurance card.", "Shari. Pakshe phone il natives ‘Auf Wiederhören’ aan parayuka (kelkkaam, kaanaam alla).": "Right. But on the phone natives say ‘Auf Wiederhören’ (hear you again, not see you again).", "Phone il Auf Wiederhören.": "On the phone: Auf Wiederhören.", "Puthiya colleague": "New colleague", "Office ile aadya divasam": "First day at the office", "Hi, njaan Lena. Ivide ellaavarum du aan, ok?": "Hi, I’m Lena. Everyone here uses du, ok?", "‘duzen’ = du use cheyyuka. Colleague offer cheythaal udane du lekk maaraam.": "duzen = to use du. When a colleague offers it, switch to du straight away.", "Avar du offer cheythu. Iniyum Sie paranjaal distance aayi thonnum. ‘Frau’ + first name upayogikkaarilla.": "They offered du. Staying with Sie now feels distant. And nobody says ‘Frau’ + first name.", "Canteen lekk varunno?": "Coming to the canteen?", "Polite aayi no paranj puthiya plan koduthu.": "You said no politely and offered a new plan.", "Weekend il enth cheythu?": "What did you do at the weekend?", "Conversation avide theerum. Cheruthaayi enthenkilum paranj thirich chodikkuka.": "The conversation ends there. Say something short and ask back.", "‘Und du?’ chodichaal conversation flow aakum.": "Asking ‘Und du?’ keeps the conversation going.", "Njaan hiking nu poyi. Monday ivide nalla busy aan, pakshe ninakk pattum!": "I went hiking. Mondays are busy here, but you’ll manage!", "Help chodikkunnath Germany il weakness alla.": "Asking for help is not a weakness in Germany.", ", ithaan shariyaaya reaction! ‘Du schaffst das’ = you can do it.": "Exactly the right reaction! ‘Du schaffst das’ = you can do it.", "Supermarket il": "At the supermarket", "Help chodikkaam": "Asking for help", "Enthenkilum help veno?": "Can I help you?", "Verb illaathe sentence aavilla. ‘Wo finde ich Reis?’ allenkil ‘Ich suche Reis.’": "Without a verb it’s not a sentence. ‘Wo finde ich Reis?’ or ‘Ich suche Reis.’", "Aisle 3, ettavum pinnil, idath.": "Aisle 3, right at the back, on the left.", "Vegathil paranjaal ingane chodikkuka. Ithaan confidence.": "If they speak fast, ask like this. That’s confidence.", "Manassilaayenkil ok. Manassilaakaathe ‘okay’ parayaruth.": "Fine if you understood. Don’t say ‘okay’ when you didn’t.", "Aisle 3. Ettavum pinnil, idath side il.": "Aisle 3. Right at the back, on the left side.", "Bag veno?": "Do you need a bag?", "Germany il bags nu panam kodukkanam, athukond swantham bag kondupokuka.": "In Germany bags cost money, so bring your own.", "Shari.": "Right.", "Stranger nod chodikkaam": "Asking a stranger", "Platform 2: S1 innu cancel. Pakaram ulla service use cheyyuka.": "Platform 2: the S1 is cancelled today. Use the replacement service.", "‘Wissen Sie, ...?’ aan stranger nod chodikkaanulla polite way.": "‘Wissen Sie, ...?’ is the polite way to ask a stranger.", "Shout cheythu otta word chodikkaruth. ‘Entschuldigung’ kond thudanguka.": "Don’t shout a single word. Start with ‘Entschuldigung’.", "Und, Ersatzverkehr. Bus munnil ninn pokum.": "Yes, the replacement service. The bus leaves from over there.", "Ariyaatha word chodikkaan ‘Was bedeutet ...?’ ettavum useful sentence aan.": "‘Was bedeutet ...?’ is the most useful sentence for a word you don’t know.", "Manassilaakaathe ‘ja, ja’ paranjaal wrong bus il kayarum. Chodikkoo!": "Saying ‘ja, ja’ without understanding gets you on the wrong bus. Ask!", "Train nu pakaram ulla bus. 20 minute koodumbol.": "A bus instead of the train. Every 20 minutes.", "Heating work cheyyunnilla": "The heating isn’t working", "Hausverwaltung ne call": "Calling the property management", ": name, address, problem. Germans ee order aan expect cheyyunnath.": "Name, address, problem. Germans expect this order.", "Problem shari, pakshe aadyam name um address um parayanam. Illenkil avarkk aaraanenn ariyilla.": "The problem is right, but give your name and address first, or they won’t know who you are.", "Eppo muthal?": "Since when?", "Shari. ‘Seit gestern Abend’ kooduthal clear aan.": "Right. ‘Seit gestern Abend’ is clearer.", "Naale technician ne ayakkum. 8 num 12 num idayil veettil undo?": "We’ll send a technician tomorrow. Are you home between 8 and 12?", "Germany il angry aayaal kaaryam vegathil nadakkilla. Polite aayi chodikkuka: ‘Ist es vielleicht heute noch möglich?’": "Getting angry won’t make things faster in Germany. Ask politely: ‘Ist es vielleicht heute noch möglich?’", "Friends nte koode": "With friends", "Oru beer koodi veno?": "Another beer?", "Germany il direct ‘no’ normal aan. Long explanation venda.": "A direct no is normal in Germany. No long explanation needed.", "Kerala style il ‘no’ ozhivaakkunnath ivide confusion undaakkum. Clear aayi parayuka.": "Avoiding a clear ‘no’ causes confusion here. Say it clearly.", "Berlin enganeyund?": "How do you like Berlin?", "‘nicht so meins’ = not really my thing. Germans honest opinion ishtappedum.": "‘nicht so meins’ = not really my thing. Germans like an honest opinion.", "Shari, pakshe ‘Ich finde ..., weil ...’ paranjaal nalla conversation aakum.": "Right, but ‘Ich finde ..., weil ...’ makes a better conversation.", "Nee Berlin il ninnalla, alle?": "You’re not from Berlin, are you?", "Ini vishappilla, alle?": "You’re not hungry any more, are you?", "Negative question nu ‘Ja’ paranjaal confusing aan. ‘Undallo!’ enn parayaan German il ‘Doch!’": "Answering ‘Ja’ to a negative question is confusing. To say ‘yes I am!’ German has ‘Doch!’", "‘Doch’ = ‘undallo / anganeyalla’. English il ithin oru word illa, Malayalam nu ith eluppamaan.": "Doch contradicts a negative question, like ‘Oh yes, I am!’. English has no single word for it.", "‘Nein’ ennaal ‘vishappilla’ ennaakum. ‘Doch’ aan shari.": "‘Nein’ would mean you’re not hungry. ‘Doch’ is right.", "Natives palappozhum ningalude German kett English lekk maarum. Help cheyyaan vendiyaan. Practice venamenkil politely chodikkuka: ‘Ich möchte Deutsch üben. Können wir Deutsch sprechen?’ Mikkavarum santhoshathode sammathikkum.": "Natives often switch to English when they hear your German. They mean to help. If you want practice, ask politely: ‘Ich möchte Deutsch üben. Können wir Deutsch sprechen?’ Most people happily agree.", "Direct aan, rude alla": "Direct, not rude", "‘No’ nerittu parayaathe chuttivalach parayum. ‘Nokkaam’ ennaal palappozhum ‘illa’ aan.": "People avoid a direct ‘no’. ‘Let’s see’ often means no.", "‘Nein, das passt mir nicht.’ Ith nerittu parayum, ath honest aayi kaanum. ‘Mal sehen’ (nokkaam) ennaalum chilappol ‘illa’ aan.": "They say ‘Nein, das passt mir nicht’ directly, and it’s seen as honest. ‘Mal sehen’ (let’s see) can also mean no.", "Clear aayi yes / no parayuka, polite words cherth: ‘Leider nicht, aber danke!’": "Say yes or no clearly, with polite words: ‘Leider nicht, aber danke!’", "Sie aadyam, du pinne": "Sie first, du later", "Praayavum position um nokki chetta, chechi, sir.": "First names come quickly, or titles depend on age and position.", "Ariyaatha adults nod Sie. Matte aal ‘Wollen wir uns duzen?’ chodichaal du. Office ilum young people num idayil du vegam varum.": "Sie with adults you don’t know. If the other person asks ‘Wollen wir uns duzen?’, switch to du. At work and among young people du comes quickly.", "Sie il thudanguka. Matte aal du use cheythaal, allenkil offer cheythaal maaruka.": "Start with Sie. Switch when the other person uses du or offers it.", "Time ennaal time": "Time means time", "10 mani ennaal 10:30 aayaalum kuzhappamilla.": "Being 10 or 15 minutes late is often fine.", "10 mani ennaal 9:55. 5 minute late aanenkil polum message cheyyum.": "10 o’clock means 9:55. People send a message even if they’re 5 minutes late.", "Late aanenkil munkootti: ‘Ich bin leider zehn Minuten später da.’": "If you’ll be late, say so in advance: ‘Ich bin leider zehn Minuten später da.’", "Ellaathinum Termin": "An appointment for everything", "Nerittu poyi kaanaam, chodikkaam.": "You can just walk in and ask.", "Doctor, office, bank, hairdresser polum: aadyam appointment.": "Doctor, office, bank, even the hairdresser: appointment first.", "‘Ich möchte einen Termin vereinbaren.’ Ee sentence eppozhum ready aakki vekkuka.": "‘Ich möchte einen Termin vereinbaren.’ Always have this sentence ready.", "‘Wie geht’s?’ oru real question aan": "‘Wie geht’s?’ is a real question", "‘Sugamaano?’ ellaavarodum, aarum detail parayilla.": "‘How are you?’ is just a greeting, and nobody expects details.", "Friends chodichaal sharikkum ariyaan aan. Cashier ‘Wie geht’s?’ chodikkaarilla. Strangers nod small talk cheruthaan: weather, train, weekend.": "When friends ask, they really want to know. Cashiers don’t ask ‘Wie geht’s?’. Small talk with strangers is short: weather, trains, the weekend.", "Friend nod honest aayi parayaam: ‘Ehrlich gesagt, nicht so gut.’ Strangers nod short aayi.": "With a friend you can be honest: ‘Ehrlich gesagt, nicht so gut.’ With strangers keep it short.", "Sunday quiet aan": "Sunday is quiet", "Sunday shops thurannirikkum, bahalam normal.": "Shops are open on Sunday, noise is normal.", "Sunday mikka shops um adachirikkum. Drilling, loud music paadilla. Pala buildings ilum raathri 10 kazhinj quiet time.": "Most shops are closed on Sunday. No drilling or loud music. Many buildings have quiet time after 10 pm.", "Shopping Saturday theerkkuka. Neighbour paraathi paranjaal: ‘Entschuldigung, das wusste ich nicht.’": "Do your shopping on Saturday. If a neighbour complains: ‘Entschuldigung, das wusste ich nicht.’", "‘Bitte’ kk 5 artham": "‘Bitte’ has 5 meanings", "Please, thank you, sorry: ellam vere words.": "Please, thank you, sorry: all different words.", "Bitte = please. Danke → Bitte = you’re welcome. Bitte (saadhanam kodukkumbol) = here you go. Bitte? = pardon? Ja, bitte = yes, please.": "Bitte = please. Danke → Bitte = you’re welcome. Bitte (handing something over) = here you go. Bitte? = pardon? Ja, bitte = yes, please.", "Aarenkilum Danke paranjaal reply: ‘Bitte!’ allenkil ‘Gern!’": "When someone says Danke, reply ‘Bitte!’ or ‘Gern!’", "Doch: Malayali kk eluppam": "Doch: the word English is missing", "‘Vishappille?’ – ‘Undallo!’ Negative question ne ethirkkaan namukk word und.": "‘You’re not hungry?’ – ‘Yes I am!’ English needs a whole phrase to contradict a negative question.", "‘Hast du keinen Hunger?’ – ‘Doch!’ English il ithin word illa, German il und.": "‘Hast du keinen Hunger?’ – ‘Doch!’ English has no word for this; German does.", "Negative question nu yes enn parayaan Ja alla, Doch.": "To say yes to a negative question, use Doch, not Ja.", "‘Onnu’ cherthaal soft aakum: ‘Onnu varaamo?’": "English softens requests with ‘just’ or ‘could you maybe’.", "‘Kannst du mal kommen?’ mal = ‘onnu’, request soft aakkum. ‘Das ist halt so’ = anganeyokkeyaan.": "‘Kannst du mal kommen?’ mal = ‘just’, it softens a request. ‘Das ist halt so’ = that’s just how it is.", "Requests il mal cherkkuka: ‘Kannst du mir mal helfen?’ Natives pole thonnum.": "Add mal to requests: ‘Kannst du mir mal helfen?’ You’ll sound like a native.", "Feedback personal alla": "Feedback isn’t personal", "Boss nerittu thett paranjaal insult aayi thonnaam.": "If the boss points out a mistake directly, it can feel like an insult.", "‘Das ist falsch, mach das bitte noch mal.’ Ith work ne pattiyaan, ningale pattiyalla. Athin shesham normal aayi samsaarikkum.": "‘Das ist falsch, mach das bitte noch mal.’ This is about the work, not about you. Afterwards they talk to you normally.", "Calm aayi: ‘Okay, danke für das Feedback. Ich mache das.’": "Stay calm: ‘Okay, danke für das Feedback. Ich mache das.’", "Letters nu reply, deadline": "Letters, replies, deadlines", "Letters athra important alla, pinne nokkaam.": "Letters aren’t that important, I’ll look later.", "Office letters (Behörde, insurance, landlord) ellam important. ‘Frist’ = deadline. Miss cheythaal problem.": "Official letters (Behörde, insurance, landlord) all matter. ‘Frist’ = deadline. Missing it causes problems.", "Ella letter ilum ‘Frist’ allenkil ‘bis zum’ thirayuka. Date calendar il ezhuthuka.": "In every letter look for ‘Frist’ or ‘bis zum’. Put the date in your calendar.", "Colleague: ‘Wollen wir uns duzen?’ Ningal:": "Colleague: ‘Wollen wir uns duzen?’ You:", "Meeting 10 manikk. Eppo ethanam?": "Meeting at 10. When should you arrive?", "‘Kommst du nicht mit?’ Ningal varunnund:": "‘Kommst du nicht mit?’ You are coming:", "Boss: ‘Das ist falsch.’ Ithinte meaning:": "Boss: ‘Das ist falsch.’ This means:", "Work il oru mistake und": "There is a mistake in the work", "Boss nu enne ishtamalla": "The boss doesn’t like me", "Sunday vaikitt eth cheyyaruth?": "What shouldn’t you do on Sunday evening?", "Wall il drill cheyyuka": "Drill into the wall", "Park il nadakkuka": "Walk in the park", "Aaro ‘Danke!’ paranju. Reply:": "Someone said ‘Danke!’. Reply:", "Ippo chuttum kaanunna 5 saadhanangal article od koodi parayuka.": "Name 5 things you can see around you, with their articles.", "Innathe plan parayuka.": "Say your plan for today.", "Innale cheytha kaaryangal Perfekt il.": "What you did yesterday, in Perfekt.", "Cooking cheyyumbol oro step um parayuka.": "While cooking, say each step.", "Oru friend ne describe cheyyuka.": "Describe a friend.", "Oru kaaryathe patti opinion parayuka.": "Give your opinion on something.", "Oru shop ne call cheyyunnath imagine cheyyuka.": "Imagine calling a shop.", "Weekend plan parayuka.": "Say your plan for the weekend.", "Enthenkilum problem politely complain cheyyuka.": "Complain politely about a problem.", "Ningalude veed / flat describe cheyyuka.": "Describe your home or flat.", "Kerala ye patti oru German friend nod parayuka.": "Tell a German friend about your home country.", "Ningal enthukond German padikkunnu?": "Why are you learning German?", "Engane padikkanam: independent user aavaan": "How to learn: becoming an independent user", "Independent user ennaal (CEFR B1): parichayamulla situations il swanthamaayi kaaryangal nadathaan, ariyaathath chodich manassilaakkaan, abhipraayam parayaan kazhiyuka. A1, A2 aan athilekkulla vazhi. Divasavum 45 minute, pinne ella aazhchayum oru real conversation.": "An independent user (CEFR B1) can handle familiar situations alone, ask about what they don’t understand, and give an opinion. A1 and A2 are the way there. 45 minutes a day, plus one real conversation every week.", "Lesson ile flashcards, article od koodi urakke.": "The lesson’s flashcards, out loud, with the article.", "Native speed il kett athe pole urakke parayuka (shadowing).": "Listen at native speed and repeat exactly (shadowing).", "Oru lesson nte grammar, 5/5 kittunnath vare.": "One lesson’s grammar, until you get 5/5.", "Oru Talk situation, pinne 2 min self-talk. Mic undenkil paranj check cheyyuka.": "One Talk situation, then 2 minutes of self-talk. If you have a mic, check yourself.", "Ith oru guide maathram. Samayam kuravaanenkil kooduthal weeks edukkum, kuzhappamilla. Speed alla, regularity aan important.": "This is only a guide. With less time it takes more weeks, and that’s fine. Regularity matters more than speed.", "Ella aazhchayum: real natives": "Every week: real natives", "Oru real conversation: bakery, shop, neighbour. Script munkootti ezhuthi vekkaam.": "One real conversation: bakery, shop, neighbour. You can write a script beforehand.", "Tandem partner: ningal English / Malayalam padippikkunnu, avar German. Tandem polulla apps und.": "Tandem partner: you teach English, they teach German. There are apps like Tandem for this.", "Sprachcafé: library kalilum Volkshochschule (VHS) ilum palappozhum free conversation evenings undaakum.": "Sprachcafé: libraries and the Volkshochschule (VHS) often have free conversation evenings.", "Confidence kalayunna mistakes": "Mistakes that kill confidence", "Perfect aakunnath vare samsaarikkaathirikkuka. Natives nu perfect venda, try cheyyunnath mathi.": "Not speaking until you’re perfect. Natives don’t need perfect; trying is enough.", "Manassilaakaathe ‘ja, ja’ parayuka. Rescue sentences use cheyyuka.": "Saying ‘ja, ja’ without understanding. Use the rescue sentences.", "Native English lekk maarumbol koode maaruka. ‘Ich möchte Deutsch üben’ parayuka.": "Switching to English when the native does. Say ‘Ich möchte Deutsch üben’.", "Malayalam il chinthich word by word translate cheyyuka. Self-talk kond German brain build cheyyuka.": "Thinking in English and translating word by word. Build a German brain with self-talk.", "Hello": "Hello", "Good morning": "Good morning", "Hello (pakal, formal)": "Hello (daytime, formal)", "Good evening": "Good evening", "Good night": "Good night", "Bye (friends nod)": "Bye (to friends)", "Bye (formal)": "Bye (formal)", "Sugamaano? (formal)": "How are you? (formal)", "Enthokkeyund? (casual)": "How’s it going? (casual)", "Fine, thanks. Ninakko?": "Fine, thanks. And you?", "Anna": "Anna", "Essen (food)": "Essen (food)", "Indien (India)": "Indien (India)", "ja (yes)": "ja (yes)", "Vater (father)": "Vater (father)", "Wasser (water)": "Wasser (water)", "Zug (train)": "Zug (train)", "Mädchen, schön, müde": "Mädchen, schön, müde", "Straße (road)": "Straße (road)", "Athinte spelling entha?": "How do you spell that?", "0": "0", "1, 2, 3": "1, 2, 3", "4, 5, 6": "4, 5, 6", "7, 8, 9, 10": "7, 8, 9, 10", "11, 12": "11, 12", "16, 17": "16, 17", "20": "20", "21": "21", "30": "30", "100": "100", "Ente per Anu.": "My name is Anu.", "Enikk 24 vayass.": "I’m 24 years old.", "Njaan India yil ninnaan.": "I’m from India.", "Njaan Berlin il aan thaamasam.": "I live in Berlin.", "Enikk Malayalavum English um ariyaam.": "I speak Malayalam and English.", "Njaan German padikkunnu.": "I’m learning German.", "Njaan student aan (male / female).": "I’m a student (male / female).", "Ente hobby cooking aan.": "My hobby is cooking.", "Ningal evide ninnaan?": "Where are you from?", "Ninte per entha?": "What’s your name?", "Achan": "Father", "Amma": "Mother", "Parents": "Parents", "Brother": "Brother", "Sister": "Sister", "Husband / man": "Husband / man", "Wife / woman": "Wife / woman", "Kutti, kuttikal": "Child, children", "Njaan married aan / single aan.": "I’m married / single.", "Enikk randu brothers und.": "I have two brothers.", "Enikk oru coffee venam.": "I’d like a coffee.", "Oru water, please": "A water, please", "Ithin ethrayaa?": "How much is this?", "Ithin 3 euro.": "That’s 3 euros.", "Bread": "Bread", "Rice / choru": "Rice", "Vegetables": "Vegetables", "Milk": "Milk", "Njaan meat kazhikkilla.": "I don’t eat meat.", "Bill, please.": "The bill, please.", "Time ethrayaayi?": "What time is it?", "8 maniyaayi.": "It’s 8 o’clock.", "8:30 (9:30 alla!)": "8:30 (not 9:30!)", "3:15": "3:15", "3:45": "3:45", "Monday, Tuesday, Wednesday": "Monday, Tuesday, Wednesday", "Thursday, Friday": "Thursday, Friday", "Saturday, Sunday": "Saturday, Sunday", "Innu, naale, innale": "today, tomorrow, yesterday", "Flat": "Flat", "Room": "Room", "Kitchen": "Kitchen", "Bathroom": "Bathroom", "Balcony": "Balcony", "Rent / vaadaka": "Rent", "Flat valuthum nalla light ullathumaan.": "The flat is big and bright.", "Oru balcony und.": "There is a balcony.", "Njaan oru flat nokkunnu.": "I’m looking for a flat.", "I am, you are": "I am, you are", "He / she is": "He / she is", "We are": "We are", "I have, you have": "I have, you have", "He has": "He has", "I live, you live, he lives": "I live, you live, he lives", "Innu njaan work cheyyunnu.": "Today I’m working.", "The table, a table": "The table, a table", "The bag, a bag": "The bag, a bag", "The book, a book": "The book, a book", "The books": "The books", "Enikk oru brother und.": "I have a brother.", "Enikk car illa.": "I don’t have a car.", "Newspaper, girl": "Newspaper, girl", "Railway station evideyaa?": "Where is the railway station?", "Straight": "Straight on", "Left, right": "Left, right", "Left lekk pokoo.": "Go left.", "Bus / tram stop": "Bus / tram stop", "Pharmacy": "Pharmacy", "Metro edukkoo.": "Take the U-Bahn.", "Njaan bus il pokunnu.": "I go by bus.", "Njaan nadann pokunnu.": "I walk.", "Enne onnu help cheyyaamo?": "Could you help me, please?", "Window onnu thurakkaamo?": "Could you open the window?", "Onnukoodi parayaamo?": "Could you say that again?", "Sure, santhosham.": "Sure, gladly.", "Sorry, ath pattilla.": "Sorry, that’s not possible.", "Enikk oru appointment venam.": "I’d like an appointment.", "Monday free aano?": "Are you free on Monday?", "Njaan German padichu.": "I learned German.", "Njangal choru kazhichu.": "We ate rice.", "Njaan kure neram urangi.": "I slept for a long time.", "Njaan Berlin lekk poyi.": "I went to Berlin.", "Avan veettil thanne irunnu.": "He stayed at home.", "Innale enth cheythu?": "What did you do yesterday?", "Innu enikk work und (must).": "I have to work today.", "Ivide smoke cheyyaan paadilla.": "You’re not allowed to smoke here.", "Enikk nannaayi cook cheyyaan ariyaam.": "I can cook well.", "Njangalkk Kerala kk pokanam (want).": "We want to fly to Kerala.", "Ningal 8 manikk avide undaakanam (aaro paranju).": "You’re supposed to be there at 8 (someone said so).", "Njaan train il pokunnu.": "I go by train.", "Njaan sister nte koode aan thaamasam.": "I live with my sister.", "Njaan doctor nte aduth pokunnu.": "I’m going to the doctor.", "Gift ammayude vaka aan.": "The gift is from my mother.", "Njaan kuttikk oru book kodukkunnu.": "I give the child a book.", "Enikk ith ishtamaayi.": "I like it.", "Germany il work cheyyaan aagraham ullathukond njaan German padikkunnu.": "I’m learning German because I want to work in Germany.", "Avan naale varum enn thonnunnu.": "I think he’ll come tomorrow.", "Mazha peythaal njaan veettil irikkum.": "If it rains, I stay at home.", "Sick aayathukond njaan varunnilla.": "I’m not coming because I’m sick.", "Njaan cook aayi work cheyyunnu.": "I work as a cook.", "Innu enikk morning shift aan.": "I’m on the morning shift today.", "Njaan oru job nokkunnu.": "I’m looking for a job.", "Job application": "Job application", "CV": "CV", "Enikk oru interview und.": "I have a job interview.", "Colleague (male, female)": "Colleague (male, female)", "Innale enikk sugamillaayirunnu.": "I was sick yesterday.", "Enikk thalavedana und.": "I have a headache.", "Vayaruvedana und.": "My stomach hurts.", "Enikk pani und.": "I have a fever.", "Eppo muthal aan pani?": "How long have you had a fever?", "Moonnu divasamaayi.": "For three days.", "Enikk sick leave certificate venam.": "I need a sick note.", "Get well soon!": "Get well soon!", "Munich lekk oru ticket, please.": "A ticket to Munich, please.", "Return ticket": "Return ticket", "Train eth platform il ninnaa?": "Which platform does the train leave from?", "Train 10 min late aan.": "The train is 10 minutes late.", "Train cancel aayi.": "The train is cancelled.", "Enikk Köln il train maari kayaranam.": "I have to change trains in Cologne.", "Njaan aunty yude aduthekk pokunnu.": "I’m going to my aunt’s.", "Big, bigger, biggest": "Big, bigger, biggest", "Good, better, best": "Good, better, best", "Like, like more, like most": "Like, prefer, like most", "Berlin, Kochi yekkaal valuthaan.": "Berlin is bigger than Kochi.", "Coffee yekkaal enikk tea aan ishtam.": "I prefer tea to coffee.", "Anna kk ente same age aan.": "Anna is as old as me.", "Saturday free aano?": "Are you free on Saturday?", "Namukk movie kk poyaalo?": "Shall we go to the cinema?", "Football kalikkaan mood undo?": "Do you feel like playing football?", "Good idea!": "Good idea!", "Sorry, pattilla. Enikk work und.": "Sorry, I can’t. I have to work.", "Sunday aayaalo?": "How about Sunday?", "7 manikk station il kaanaam?": "Shall we meet at the station at 7?", "Dear Maria / Thomas (ariyunnavar)": "Dear Maria / Thomas (people you know)", "Dear Ms Weber (formal)": "Dear Ms Weber (formal)", "Dear Sir or Madam": "Dear Sir or Madam", "Ninte email nu thanks.": "Thanks for your email.", "Sorry, Friday varaan pattilla, kaaranam ...": "Sorry, I can’t come on Friday because ...", "Regards (casual)": "Regards (casual)", "Yours sincerely (formal)": "Yours sincerely (formal)", "Paranjath manassilaayilla, onnukoodi?": "Pardon? I didn’t catch that.", "Kurach pathukke parayaamo?": "Could you speak more slowly, please?", "Orikkal koodi, please.": "Once more, please.", "‘Feierabend’ ennaal entha?": "What does ‘Feierabend’ mean?", "‘charger’ nu German il enth parayum?": "How do you say ‘charger’ in German?", "Enikk ath manassilaayilla.": "I didn’t understand that.", "Ningal uddheshichath ... aano?": "Do you mean ...?", "Njaan manassilaakkiyath shariyaano: naale 9 nu?": "Did I get that right: tomorrow at 9?", "Onnu ezhuthi tharaamo?": "Could you write it down, please?", "Ente German ippozhum athra nallathalla, pakshe njaan padikkunnu.": "My German isn’t very good yet, but I’m learning.", "Enikk German practice cheyyanam. Namukk German il samsaarikkaamo?": "I’d like to practise German. Can we speak German?", "Athinte per enthaayirunnu?": "What was it called again?", "Shari, appol ... (sentence thudangaan)": "Well, so ... (to start a sentence)", "Oru nimisham ...": "Just a moment ...", "Nalla chodyam! (aalochikkaan samayam)": "Good question! (time to think)", "Hmm, athaayath ...": "Hmm, well ...", "Engane parayanam ...": "How should I put it ...", "Athe, exactly!": "Exactly!", "Enikk kitti / und": "I’ve got it / I have it", "Ninakk samayam undo?": "Do you have time?", "Illa": "No", "Alle?": "Right? / Isn’t it?", "Ariyilla": "I don’t know", "Kuzhappamilla, ok": "It’s fine, ok", "... undo?": "Is there ...?", "Entha pattiyath?": "What’s up? / What happened?", "Oru second!": "One second!", "Athe, shariyaan": "Yes, that’s right", "Manassilaayi, ok": "Got it, ok", "Lunch time greeting (office il)": "Lunch-time greeting (at work)", "Joli kazhinju, ini free!": "Work’s done, time off!"};
@@ -1476,33 +1622,91 @@ const ico = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" str
 const ICONS = { a1:["greet","abc","num","person","family","food","clock","home","verb","tag","map","cal"],
                 a2:["past","modal","gift","link","work","doc","train","bars","chat","mail"] };
 
-const HERO_ART = `<svg viewBox="0 0 520 460" role="img" aria-label="Kerala backwaters with a houseboat and coconut palms, a flight path arcing to the Berlin TV tower">
- <defs><clipPath id="c"><rect x="0" y="0" width="520" height="460" rx="24"/></clipPath></defs>
- <g clip-path="url(#c)">
-  <rect width="520" height="460" fill="var(--sky)"/>
-  <circle cx="150" cy="150" r="64" fill="#E3A21A" opacity=".9"/>
-  <path d="M0 300 C120 280 220 290 300 300 S440 318 520 300 V460 H0Z" fill="var(--water)"/>
-  <path d="M0 340 C90 330 170 336 260 342 S420 352 520 338 V460 H0Z" fill="#1E5A4F" opacity=".12"/>
-  <g stroke="#1E5A4F" stroke-width="2" fill="none" opacity=".35" stroke-linecap="round"><path d="M40 372h46M120 388h60M60 410h36M300 380h54M380 404h70"/></g>
-  <g fill="none" stroke="#1E5A4F" stroke-linecap="round"><path d="M70 312 C78 250 74 200 96 150" stroke-width="7"/><path d="M118 318 C124 262 132 226 150 196" stroke-width="6"/></g>
-  <g fill="#1E5A4F">
-   <path d="M96 150 C70 130 40 136 22 156 C52 146 74 150 96 150Z"/><path d="M96 150 C80 118 52 106 30 110 C58 120 78 132 96 150Z"/>
-   <path d="M96 150 C102 116 126 98 150 96 C126 112 110 128 96 150Z"/><path d="M96 150 C124 136 156 142 172 162 C142 152 120 150 96 150Z"/>
-   <path d="M96 150 C110 170 112 196 104 214 C102 190 100 170 96 150Z"/><path d="M150 196 C130 180 106 184 92 200 C116 192 132 194 150 196Z"/>
-   <path d="M150 196 C156 170 176 158 196 158 C176 170 162 180 150 196Z"/><path d="M150 196 C172 188 196 196 206 214 C184 204 168 200 150 196Z"/>
-   <path d="M150 196 C140 172 120 162 104 164 C124 172 138 182 150 196Z"/>
+const HERO_ART = `<svg viewBox="0 0 520 440" role="img" aria-label="A small Kerala elephant with a school bag holds a pretzel and says Hallo, with coconut palms on one side and the Berlin TV tower on the other">
+ <defs>
+  <clipPath id="hc"><path d="M40 70 C40 30 80 14 130 16 L400 10 C460 8 500 40 504 96 L510 330 C512 392 470 424 410 424 L110 430 C58 430 20 398 18 340 Z"/></clipPath>
+ </defs>
+ <g clip-path="url(#hc)">
+  <rect width="520" height="440" fill="#DCE8FF"/>
+  <circle cx="452" cy="104" r="40" fill="#FFB627"/>
+  <!-- Berlin side -->
+  <g fill="#9FB6DE">
+   <rect x="392" y="236" width="26" height="90" rx="3"/><rect x="422" y="214" width="30" height="112" rx="3"/><rect x="456" y="252" width="40" height="74" rx="3"/>
   </g>
-  <circle cx="98" cy="156" r="5" fill="#7A5200"/><circle cx="90" cy="158" r="4.5" fill="#7A5200"/>
-  <g><path d="M150 322 C190 340 300 340 344 318 L336 330 C300 352 196 352 160 334Z" fill="#7A5200"/>
-   <path d="M170 322 C176 296 214 284 250 284 C290 284 322 296 328 320 C300 328 200 330 170 322Z" fill="#C98A10"/>
-   <path d="M186 318 C192 302 220 294 250 294 C282 294 306 302 312 316" fill="none" stroke="#7A5200" stroke-width="2"/>
-   <g stroke="#7A5200" stroke-width="2"><path d="M214 296v24M250 292v28M286 296v22"/></g></g>
-  <path d="M200 120 C280 30 380 30 430 110" fill="none" stroke="#1E5A4F" stroke-width="2.2" stroke-dasharray="2 9" stroke-linecap="round"/>
-  <g transform="translate(336 52) rotate(14)" fill="#13241C"><path d="M-14 0 L14 -2 L18 0 L14 2Z"/><path d="M0 -1 L-6 -11 L-2 -11 L6 -1Z"/><path d="M0 1 L-6 11 L-2 11 L6 1Z"/><path d="M-12 -1 L-16 -6 L-13 -6 L-9 -1Z"/></g>
-  <g fill="#13241C"><rect x="438" y="110" width="3" height="40"/><path d="M434 150 h11 l2 160 h-15z"/><circle cx="439.5" cy="176" r="17"/><rect x="430" y="196" width="19" height="7" rx="2"/><path d="M412 312 h56 v8 h-56z"/></g>
-  <circle cx="434" cy="171" r="4" fill="var(--sky)" opacity=".6"/>
-  <g fill="#13241C" opacity=".55"><rect x="470" y="262" width="22" height="52"/><rect x="494" y="246" width="18" height="68"/><rect x="388" y="276" width="20" height="38"/><rect x="364" y="288" width="22" height="26"/></g>
- </g></svg>`;
+  <g fill="#1B3A6B">
+   <rect x="352" y="84" width="5" height="62" rx="2"/>
+   <path d="M346 150 h17 l5 180 h-27z"/>
+   <circle cx="354.5" cy="162" r="22"/>
+   <rect x="342" y="184" width="25" height="8" rx="3"/>
+  </g>
+  <circle cx="348" cy="156" r="6" fill="#DCE8FF" opacity=".55"/>
+  <!-- Kerala side -->
+  <g fill="none" stroke="#1E6B54" stroke-linecap="round">
+   <path d="M86 330 C92 260 86 210 110 160" stroke-width="9"/>
+   <path d="M44 334 C46 286 52 250 68 222" stroke-width="7"/>
+  </g>
+  <g fill="#23866A">
+   <path d="M110 160 C82 140 50 146 30 168 C62 156 86 160 110 160Z"/>
+   <path d="M110 160 C94 126 62 114 38 118 C68 128 90 142 110 160Z"/>
+   <path d="M110 160 C118 124 142 104 170 102 C144 120 126 136 110 160Z"/>
+   <path d="M110 160 C140 146 174 152 190 174 C160 162 136 160 110 160Z"/>
+   <path d="M68 222 C50 206 26 210 12 226 C34 218 50 218 68 222Z"/>
+   <path d="M68 222 C74 200 92 190 110 190 C92 200 80 210 68 222Z"/>
+   <path d="M68 222 C84 216 104 222 112 238 C94 230 80 226 68 222Z"/>
+  </g>
+  <circle cx="112" cy="166" r="6" fill="#8A5A00"/><circle cx="103" cy="168" r="5.5" fill="#8A5A00"/>
+  <!-- ground / water -->
+  <path d="M0 326 C110 312 230 318 300 326 S440 340 520 322 V440 H0Z" fill="#B9CDF2"/>
+  <g stroke="#1B3A6B" stroke-width="3" stroke-linecap="round" opacity=".28"><path d="M60 372h44M380 380h56M440 404h40M70 408h28"/></g>
+  <!-- shadow -->
+  <ellipse cx="250" cy="362" rx="104" ry="14" fill="#1B3A6B" opacity=".14"/>
+  <!-- elephant -->
+  <g class="ele" stroke="#1B3A6B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+   <!-- back leg + body -->
+   <path d="M300 300 v52 h-30 v-40" fill="#8EA8D6"/>
+   <path d="M178 266 C178 214 220 190 270 192 C320 194 340 226 338 268 C336 300 316 316 286 318 L206 318 C188 316 178 300 178 266Z" fill="#9DB6E2"/>
+   <path d="M214 312 v40 h30 v-40" fill="#9DB6E2"/>
+   <path d="M282 312 v40 h30 v-40" fill="#9DB6E2"/>
+   <path d="M216 346 h26 M284 346 h26" stroke-width="3"/>
+   <!-- tail -->
+   <path d="M336 262 C350 266 354 280 350 290" fill="none" stroke-width="3.5"/>
+   <!-- school bag -->
+   <path d="M262 206 C262 196 270 190 282 190 L312 192 C326 194 332 206 330 222 L326 262 C324 272 316 276 306 276 L276 274 C266 274 260 266 260 256Z" fill="#FFB627"/>
+   <path d="M266 228 h60" stroke-width="3.5" fill="none"/>
+   <path d="M290 238 v10" stroke-width="3.5"/>
+   <!-- ear (back) -->
+   <!-- head -->
+   <path d="M150 196 C150 150 184 124 222 126 C262 128 284 158 280 196 C278 226 256 246 226 248 L196 248 C168 246 150 226 150 196Z" fill="#A9C1EA"/>
+   <!-- ear -->
+   <path d="M232 152 C252 120 300 122 310 160 C318 194 298 226 262 228 C248 228 238 214 238 200" fill="#9DB6E2"/>
+   <path d="M246 164 C262 150 286 156 292 178 C296 196 284 210 268 212" fill="#F4A9B8" stroke-width="3"/>
+   <!-- eyes, cheek -->
+   <circle cx="198" cy="182" r="6.5" fill="#1B3A6B" stroke="none"/>
+   <circle cx="200" cy="179.5" r="2.2" fill="#FFFFFF" stroke="none"/>
+   <ellipse cx="214" cy="210" rx="11" ry="7" fill="#F4A9B8" stroke="none" opacity=".85"/>
+   <path d="M186 164 C192 160 200 160 206 164" fill="none" stroke-width="3.5"/>
+   <!-- trunk raised, waving -->
+   <g class="trunk">
+    <path d="M168 214 C150 216 132 204 128 184 C124 166 128 146 140 132" fill="none" stroke-width="27" stroke="#1B3A6B"/>
+    <path d="M168 214 C150 216 132 204 128 184 C124 166 128 146 140 132" fill="none" stroke-width="18" stroke="#A9C1EA"/>
+    <path d="M131 196 l9 -4 M126 178 l10 -1 M128 160 l10 2" stroke-width="3" fill="none"/>
+    <!-- pretzel -->
+    <g transform="translate(140 108) rotate(-14)" fill="none">
+     <path d="M0 28 C-26 26 -30 -4 -10 -8 C6 -11 10 8 0 16 C-10 8 -6 -11 10 -8 C30 -4 26 26 0 28Z" stroke="#1B3A6B" stroke-width="13"/>
+     <path d="M0 28 C-26 26 -30 -4 -10 -8 C6 -11 10 8 0 16 C-10 8 -6 -11 10 -8 C30 -4 26 26 0 28Z" stroke="#C9822A" stroke-width="6.5"/>
+     <g fill="#FFFFFF" stroke="none"><circle cx="-14" cy="6" r="1.6"/><circle cx="14" cy="10" r="1.6"/><circle cx="2" cy="25" r="1.6"/><circle cx="-6" cy="-6" r="1.4"/></g>
+    </g>
+   </g>
+   <!-- smile -->
+   <path d="M186 228 C194 236 206 236 212 230" fill="none" stroke-width="3.5"/>
+  </g>
+  <!-- speech bubble -->
+  <g class="bubble">
+   <path d="M44 40 C44 26 56 18 70 18 L176 16 C192 16 202 26 202 40 L202 70 C202 84 192 92 178 92 L118 94 L96 116 L98 94 L70 94 C56 94 44 86 44 72Z" fill="#FFFFFF" stroke="#1B3A6B" stroke-width="4.5" stroke-linejoin="round"/>
+   <text x="123" y="68" text-anchor="middle" font-family="'Baloo Chettan 2',system-ui,sans-serif" font-weight="800" font-size="34" fill="#1B3A6B" lang="de">Hallo!</text>
+  </g>
+ </g>
+</svg>`;
 const DECO_WAVE = `<svg viewBox="0 0 200 200" class="deco" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"><path d="M10 60c30-20 60-20 90 0s60 20 90 0"/><path d="M10 110c30-20 60-20 90 0s60 20 90 0"/><path d="M10 160c30-20 60-20 90 0s60 20 90 0"/></g></svg>`;
 const DECO_RING = `<svg viewBox="0 0 200 200" class="deco" aria-hidden="true"><g fill="none" stroke="#C98A10" stroke-width="10"><circle cx="110" cy="90" r="70"/><circle cx="110" cy="90" r="40"/></g></svg>`;
 
@@ -1621,6 +1825,10 @@ function viewHome(){
   <section class="wrap levels">
     <a class="lv a1" href="#a1"><div class="big" lang="de">A1</div><h2>${u("lvA1")}</h2><p>${u("a1desc")}</p><div class="go"><span>${A1.length} ${u("lessonsN")}</span></div></a>
     <a class="lv a2" href="#a2"><div class="big" lang="de">A2</div><h2>${u("lvA2")}</h2><p>${u("a2desc")}</p><div class="go"><span>${A2.length} ${u("lessonsN")}</span></div></a>
+  </section>
+  <section class="wrap gamestrip">
+    <h2 class="sec-h">${u("gamesH")}</h2><p class="lead" style="margin:0">${u("gamesP")}</p>
+    <div class="gtiles">${GAMES().map(g=>`<a class="gtile" href="#${g[0]}">${GICON[g[1]]}<b>${g[2]}</b><span>${g[3]}</span></a>`).join("")}</div>
   </section>
   <section class="wrap tools">
     <h2 class="sec-h" style="margin-top:0">${u("toolsH")}</h2><p class="lead" style="margin-bottom:24px">${u("toolsP")}</p>
@@ -1878,6 +2086,7 @@ document.addEventListener("click", async e => {
 
 /* ---------- phone: bottom tab bar + language switch inside menu ---------- */
 P.menu='<path d="M4 7h16M4 12h16M4 17h16"/>';
+P.game='<path d="M7 8h10a5 5 0 0 1 4.6 7l-.5 1.2a2.6 2.6 0 0 1-4.2.8L15 15H9l-1.9 2a2.6 2.6 0 0 1-4.2-.8L2.4 15A5 5 0 0 1 7 8z"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r=".6"/><circle cx="17.6" cy="13.4" r=".6"/>';
 Object.assign(UI,{tab_home:["Home","Home"],tab_lessons:["പാഠങ്ങൾ","Lessons"],tab_more:["Menu","Menu"]});
 Object.assign(EN_MAP,{"Lessons":"Lessons"});
 function renderTabs(h){
@@ -1885,8 +2094,8 @@ function renderTabs(h){
   const on = re => re.test(h) ? ' aria-current="page"' : "";
   t.innerHTML = `<a href="#"${h===""||h==="home"?' aria-current="page"':""}>${ico("home")}<span>${u("tab_home")}</span></a>`+
     `<a href="#a1"${on(/^a[12]/)}>${ico("book")}<span>${u("tab_lessons")}</span></a>`+
+    `<a href="#games"${on(/^(games|g-)/)}>${ico("game")}<span>${u("nav_games")}</span></a>`+
     `<a href="#talk"${on(/^talk/)}>${ico("chat")}<span>${u("nav_talk")}</span></a>`+
-    `<a href="#daily"${on(/^daily/)}>${ico("dumbbell")}<span>${u("nav_daily")}</span></a>`+
     `<button id="tabmenu" aria-controls="sheet">${ico("menu")}<span>${u("tab_more")}</span></button>`;
   const nav = document.getElementById("nav"), sh = document.getElementById("sheet");
   if (nav && sh) sh.innerHTML = nav.innerHTML +
@@ -1897,9 +2106,234 @@ document.addEventListener("click", e => {
   if (document.body.classList.contains("menu-open") && !e.target.closest("#nav") && !e.target.closest("#sheet") && !e.target.closest("#menubtn") && !e.target.closest("#langbtn")) document.body.classList.remove("menu-open");
 });
 
+
+/* ---------- games ---------- */
+/* [article, noun, Malayalam, Manglish, English] */
+const NOUNS = [
+ ["der","Vater","അച്ഛൻ","achan","father"],["die","Mutter","അമ്മ","amma","mother"],["der","Bruder","സഹോദരൻ","sahodaran","brother"],
+ ["die","Schwester","സഹോദരി","sahodari","sister"],["das","Brot","ബ്രെഡ്","bread","bread"],["der","Reis","ചോറ് / അരി","choru / ari","rice"],
+ ["das","Gemüse","പച്ചക്കറി","pachakkari","vegetables"],["die","Milch","പാൽ","paal","milk"],["die","Wohnung","ഫ്ലാറ്റ്","flat","flat"],
+ ["das","Zimmer","മുറി","muri","room"],["die","Küche","അടുക്കള","adukkala","kitchen"],["das","Bad","കുളിമുറി","kulimuri","bathroom"],
+ ["der","Balkon","ബാൽക്കണി","balcony","balcony"],["die","Miete","വാടക","vaadaka","rent"],["die","Haltestelle","ബസ് സ്റ്റോപ്പ്","bus stop","bus / tram stop"],
+ ["die","Apotheke","മെഡിക്കൽ ഷോപ്പ്","medical shop","pharmacy"],["der","Lebenslauf","ബയോഡാറ്റ","biodata","CV"],["der","Tisch","മേശ","mesha","table"],
+ ["der","Stuhl","കസേര","kasera","chair"],["die","Tür","വാതിൽ","vaathil","door"],["das","Fenster","ജനൽ","janal","window"],
+ ["der","Apfel","ആപ്പിൾ","apple","apple"],["die","Banane","പഴം","pazham","banana"],["der","Kaffee","കാപ്പി","kaappi","coffee"],
+ ["der","Tee","ചായ","chaaya","tea"],["das","Wasser","വെള്ളം","vellam","water"],["das","Ei","മുട്ട","mutta","egg"],
+ ["der","Zug","ട്രെയിൻ","train","train"],["das","Auto","കാർ","car","car"],["das","Fahrrad","സൈക്കിൾ","cycle","bicycle"],
+ ["die","Stadt","നഗരം","nagaram","city"],["das","Haus","വീട്","veedu","house"],["der","Arzt","ഡോക്ടർ","doctor","doctor"],
+ ["die","Schule","സ്കൂൾ","school","school"],["das","Kind","കുട്ടി","kutti","child"],["der","Hund","പട്ടി","patti","dog"],
+ ["die","Katze","പൂച്ച","poocha","cat"],["der","Fisch","മീൻ","meen","fish"],["die","Uhr","ക്ലോക്ക് / വാച്ച്","clock / watch","clock / watch"],
+ ["das","Handy","മൊബൈൽ","mobile","mobile phone"],["der","Schlüssel","താക്കോൽ","thaakkol","key"],["die","Tasche","ബാഗ്","bag","bag"],
+ ["das","Geld","പൈസ","paisa","money"],["der","Tag","ദിവസം","divasam","day"],["die","Woche","ആഴ്ച","aazhcha","week"],
+ ["das","Jahr","വർഷം","varsham","year"],["die","Sonne","സൂര്യൻ","sooryan","sun"],["der","Regen","മഴ","mazha","rain"],
+ ["das","Bett","കട്ടിൽ","kattil","bed"],["die","Arbeit","ജോലി","joli","work"],["das","Buch","പുസ്തകം","pusthakam","book"],
+ ["die","Zeitung","പത്രം","pathram","newspaper"],["der","Löffel","സ്പൂൺ","spoon","spoon"],["das","Messer","കത്തി","kathi","knife"]
+];
+const nMean = n => S==="ml" ? n[2] : S==="mg" ? n[3] : n[4];
+const nFull = n => n[0]+" "+n[1];
+const ORDERS = () => { const o=[]; for (const k of ["a1","a2"]) LEVELS[k].forEach(l=>l.ex.forEach(e=>{ if(e.t==="order") o.push(e); })); return o; };
+
+Object.assign(UI,{
+  nav_games:["Games","Games"],
+  gamesH:["കളിച്ച് പഠിക്കാം","Kalichu padikkaam"],
+  gamesP:["ഓരോ game-ഉം 2–3 മിനിറ്റ്. Lessons-ലെ words തന്നെ.","Oro game um 2–3 minute. Lessons ile words thanne."],
+  g1t:["der, die, das","der, die, das"], g1d:["ശരിയായ article tap ചെയ്യൂ, സമയം തീരുന്നതിന് മുമ്പ്.","Shariyaaya article tap cheyyu, samayam theerunnathinu mumb."],
+  g2t:["Memory cards","Memory cards"], g2d:["German word-ഉം അർത്ഥവും ജോടിയാക്കൂ.","German word um arthavum jodiyaakku."],
+  g3t:["Sentence builder","Sentence builder"], g3d:["Words ശരിയായ order-ൽ വെക്കൂ.","Words shariyaaya order il vekku."],
+  g4t:["Listening game","Listening game"], g4d:["കേട്ട word-ന്റെ അർത്ഥം tap ചെയ്യൂ.","Ketta word nte artham tap cheyyu."],
+  gPlay:["കളിക്കാം","Kalikkaam"], gAgain:["വീണ്ടും കളിക്കാം","Veendum kalikkaam"], gNext:["അടുത്തത്","Aduthathu"], gCheck:["Check","Check"],
+  gRight:["ശരി!","Shari!"], gAnsIs:["ശരിയുത്തരം:","Shariyuttharam:"], gTime:["സമയം കഴിഞ്ഞു.","Samayam kazhinju."],
+  gScore:["Score","Score"], gBest:["Best","Best"], gMoves:["Moves","Moves"], gAll:["എല്ലാ games-ഉം","Ella games um"],
+  gDone:["കഴിഞ്ഞു!","Kazhinju!"], gGood:["അടിപൊളി! നന്നായി ചെയ്തു.","Adipoli! Nannaayi cheythu."],
+  gOk:["കൊള്ളാം. ഒന്നുകൂടി കളിച്ചാൽ ഇതിലും നന്നാവും.","Kollaam. Onnukoodi kalichaal ithilum nannaavum."],
+  gListen:["വീണ്ടും കേൾക്കൂ","Veendum kelkku"], gPairs:["ജോടികൾ","Jodikal"],
+  gArtTip:["Colour tip: der നീല, die ചുവപ്പ്, das പച്ച. Noun എപ്പോഴും article-ഓടെ പഠിക്കൂ.","Colour tip: der neela, die chuvapp, das pacha. Noun eppozhum article ode padikku."],
+  gMemTip:["Card-ൽ tap ചെയ്ത് തിരിക്കൂ. German card-ൽ tap ചെയ്താൽ ഉച്ചാരണവും കേൾക്കാം.","Card il tap cheyth thirikku. German card il tap cheythaal uchaaranavum kelkkaam."],
+  gSatzTip:["Words-ൽ tap ചെയ്ത് sentence ഉണ്ടാക്കൂ. ഒരു word തിരിച്ച് എടുക്കാൻ അതിൽ വീണ്ടും tap ചെയ്യൂ.","Words il tap cheyth sentence undaakku. Oru word thirich edukkaan athil veendum tap cheyyu."],
+  gHearTip:["Speaker tap ചെയ്ത് കേൾക്കൂ, എന്നിട്ട് അർത്ഥം തിരഞ്ഞെടുക്കൂ.","Speaker tap cheyth kelkku, ennitt artham thiranjedukku."],
+  gNoVoice:["ഈ browser-ൽ German voice ഇല്ല. Chrome-ൽ തുറക്കൂ, അല്ലെങ്കിൽ phone settings-ൽ German voice ചേർക്കൂ.","Ee browser il German voice illa. Chrome il thurakku, allenkil phone settings il German voice cherkku."]
+});
+Object.assign(EN_MAP,{
+  "Kalichu padikkaam":"Learn by playing",
+  "Oro game um 2–3 minute. Lessons ile words thanne.":"Each game takes 2–3 minutes and uses words from the lessons.",
+  "Shariyaaya article tap cheyyu, samayam theerunnathinu mumb.":"Tap the right article before time runs out.",
+  "German word um arthavum jodiyaakku.":"Match each German word with its meaning.",
+  "Words shariyaaya order il vekku.":"Put the words in the right order.",
+  "Ketta word nte artham tap cheyyu.":"Hear a word, tap its meaning.",
+  "Kalikkaam":"Play","Veendum kalikkaam":"Play again","Aduthathu":"Next","Shari!":"Correct!","Shariyuttharam:":"Correct answer:",
+  "Samayam kazhinju.":"Time's up.","Ella games um":"All games","Kazhinju!":"Finished!","Adipoli! Nannaayi cheythu.":"Great job!",
+  "Kollaam. Onnukoodi kalichaal ithilum nannaavum.":"Not bad. One more round and you'll do even better.",
+  "Veendum kelkku":"Listen again","Jodikal":"Pairs",
+  "Colour tip: der neela, die chuvapp, das pacha. Noun eppozhum article ode padikku.":"Colour tip: der is blue, die is red, das is green. Always learn a noun together with its article.",
+  "Card il tap cheyth thirikku. German card il tap cheythaal uchaaranavum kelkkaam.":"Tap a card to turn it. German cards are also read aloud.",
+  "Words il tap cheyth sentence undaakku. Oru word thirich edukkaan athil veendum tap cheyyu.":"Tap the words to build the sentence. Tap a word again to send it back.",
+  "Speaker tap cheyth kelkku, ennitt artham thiranjedukku.":"Tap the speaker to listen, then pick the meaning.",
+  "Ee browser il German voice illa. Chrome il thurakku, allenkil phone settings il German voice cherkku.":"This browser has no German voice. Open the site in Chrome, or add a German voice in your phone settings."
+});
+
+/* hand-drawn icons for the game tiles */
+const GICON = {
+ art:`<svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#1B3A6B" stroke-width="2.5" stroke-linejoin="round"><rect x="6" y="8" width="40" height="15" rx="7.5" fill="#2B63D9"/><rect x="14" y="25" width="40" height="15" rx="7.5" fill="#D93A41"/><rect x="10" y="42" width="40" height="15" rx="7.5" fill="#147D52"/></g><g fill="#fff" font-family="'Baloo Chettan 2',sans-serif" font-weight="800" font-size="11" text-anchor="middle"><text x="26" y="19.5">der</text><text x="34" y="36.5">die</text><text x="30" y="53.5">das</text></g></svg>`,
+ mem:`<svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#1B3A6B" stroke-width="2.5" stroke-linejoin="round"><rect x="6" y="12" width="26" height="36" rx="6" fill="#1B3A6B" transform="rotate(-10 19 30)"/><rect x="30" y="14" width="26" height="36" rx="6" fill="#fff" transform="rotate(8 43 32)"/></g><circle cx="19" cy="30" r="5" fill="#FFB627" transform="rotate(-10 19 30)"/><text x="43" y="40" font-family="'Baloo Chettan 2',sans-serif" font-weight="800" font-size="20" fill="#1B3A6B" text-anchor="middle" transform="rotate(8 43 32)">?</text></svg>`,
+ satz:`<svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#1B3A6B" stroke-width="2.5" stroke-linejoin="round"><rect x="4" y="12" width="22" height="14" rx="5" fill="#fff"/><rect x="30" y="12" width="30" height="14" rx="5" fill="#fff"/><rect x="4" y="38" width="30" height="14" rx="5" fill="#DCE8FF"/><rect x="38" y="38" width="22" height="14" rx="5" fill="#FFB627"/></g><path d="M48 28 C50 33 50 34 49 37" fill="none" stroke="#1B3A6B" stroke-width="2.5" stroke-linecap="round"/><path d="M45 34 l4 4 l3 -5" fill="none" stroke="#1B3A6B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+ hear:`<svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#1B3A6B" stroke-width="2.5" stroke-linejoin="round"><path d="M8 24 h10 l14 -11 v38 l-14 -11 H8z" fill="#1B3A6B"/></g><g fill="none" stroke="#FFB627" stroke-width="4" stroke-linecap="round"><path d="M40 24 c4 4 4 12 0 16"/><path d="M47 18 c8 8 8 20 0 28"/></g></svg>`
+};
+const GAMES = () => [["g-artikel","art",u("g1t"),u("g1d")],["g-memory","mem",u("g2t"),u("g2d")],["g-satz","satz",u("g3t"),u("g3d")],["g-hoeren","hear",u("g4t"),u("g4d")]];
+
+/* small elephant for game screens; mood: "happy" | "think" */
+function mascot(mood){
+  const mouth = mood==="think" ? `<circle cx="47" cy="78" r="3.5" fill="#1B3A6B"/>` : `<path d="M40 76 C45 82 53 82 57 77" fill="none" stroke="#1B3A6B" stroke-width="3.5" stroke-linecap="round"/>`;
+  return `<svg class="mascot" viewBox="0 0 130 118" aria-hidden="true"><g stroke="#1B3A6B" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M66 30 C84 6 120 10 124 42 C128 70 108 92 82 92" fill="#9DB6E2"/>
+   <path d="M78 42 C90 32 108 38 110 54 C112 68 102 78 90 78" fill="#F4A9B8" stroke-width="3"/>
+   <path d="M14 58 C14 28 38 12 62 14 C88 16 100 38 96 62 C94 84 78 96 58 96 L44 96 C26 94 14 80 14 58Z" fill="#A9C1EA"/>
+   <path d="M30 80 C18 84 8 96 10 110" fill="none" stroke-width="17"/><path d="M30 80 C18 84 8 96 10 110" fill="none" stroke="#A9C1EA" stroke-width="10"/></g>
+   <circle cx="44" cy="50" r="5.5" fill="#1B3A6B"/><circle cx="45.8" cy="48" r="1.9" fill="#fff"/><ellipse cx="62" cy="68" rx="8" ry="5" fill="#F4A9B8" opacity=".85"/>${mouth}</svg>`;
+}
+
+let G = null;
+function gStop(){ if (G && G.t) { clearTimeout(G.t); G.t = null; } }
+const best = (k, v, lower) => { let b = null; try { b = JSON.parse(localStorage.getItem("dp-best-"+k)); } catch(e){} if (v!=null && (b==null || (lower ? v<b : v>b))) { b = v; try { localStorage.setItem("dp-best-"+k, JSON.stringify(v)); } catch(e){} } return b; };
+const gCrumb = t => crumb(`<a href="#games">${u("nav_games")}</a>`, t);
+const dots = (n, i, res) => `<ol class="gdots" aria-hidden="true">${Array.from({length:n},(_,j)=>`<li class="${j<i ? (res[j]?"ok":"no") : j===i?"cur":""}"></li>`).join("")}</ol>`;
+
+function viewGames(){
+  return `<div class="wrap narrow">${crumb(u("nav_games"))}
+   <div class="ghead">${mascot("happy")}<div><h1 class="page">${u("gamesH")}</h1><p class="lead" style="margin:8px 0 0">${u("gamesP")}</p></div></div>
+   <div class="gtiles two">${GAMES().map(g=>`<a class="gtile" href="#${g[0]}">${GICON[g[1]]}<b>${g[2]}</b><span>${g[3]}</span></a>`).join("")}</div>
+   <div style="height:72px"></div></div>`;
+}
+function gIntro(key, title, tip, bestTxt){
+  return `<section class="gbox gintro">${mascot("happy")}
+   <h1 class="page">${title}</h1><p class="lead">${tip}</p>
+   ${bestTxt ? `<p class="gbest">${bestTxt}</p>` : ""}
+   <button class="btn mango gstart" data-g="${key}">${u("gPlay")}</button></section>`;
+}
+function gDone(key, title, main, bestTxt, good){
+  return `<section class="gbox gend g-anim">${mascot(good?"happy":"think")}<h2>${u("gDone")}</h2>
+   <p class="gbig">${main}</p><p class="gbest">${bestTxt}</p><p>${good ? u("gGood") : u("gOk")}</p>
+   <div class="rowbtn" style="justify-content:center;flex-wrap:wrap"><button class="btn mango gstart" data-g="${key}">${u("gAgain")}</button><a class="btn ghost2" href="#games">${u("gAll")}</a></div></section>`;
+}
+const gWrap = (title, inner) => `<div class="wrap narrow">${gCrumb(title)}<div id="gstage">${inner}</div><div style="height:72px"></div></div>`;
+const stage = h => { const s = document.getElementById("gstage"); if (s) s.innerHTML = h; };
+
+/* 1. der / die / das */
+const ART_N = 10, ART_MS = 8000;
+function artStart(){ gStop(); G = {k:"art", list:shuffle(NOUNS).slice(0,ART_N), i:0, res:[], picked:null}; artRender(); }
+function artRender(){
+  gStop(); const n = G.list[G.i];
+  if (!n) { const sc = G.res.filter(Boolean).length, b = best("art", sc); stage(gDone("art", u("g1t"), `${sc} / ${ART_N}`, `${u("gBest")}: ${b} / ${ART_N}`, sc>=7)); return; }
+  const fin = G.picked!==null;
+  const btns = ["der","die","das"].map(a=>{ let c = "artbtn a-"+a; if (fin){ if (a===n[0]) c+=" g-ok"; else if (a===G.picked) c+=" g-no"; } return `<button class="${c}" data-a="${a}" lang="de"${fin?" disabled":""}>${a}</button>`; }).join("");
+  stage(`<section class="gbox">${dots(ART_N, G.i, G.res)}
+    <div class="timer${fin?" stop":""}"><i style="animation-duration:${ART_MS}ms"></i></div>
+    <p class="gword" lang="de">${fin ? `<span class="c-${n[0]}">${n[0]}</span> ` : ""}${n[1]}</p>
+    <p class="gmean">${fin ? esc(nMean(n)) : "&nbsp;"}</p>
+    <div class="artrow">${btns}</div>
+    <div class="gfb" aria-live="polite">${fin ? (G.picked===n[0] ? `<b class="okc">${u("gRight")}</b>` : `<b class="noc">${G.picked==="time"?u("gTime"):""} ${u("gAnsIs")}</b> <span lang="de">${nFull(n)}</span>`) : ""}</div>
+    ${fin ? `<button class="btn gnext" data-g="art">${u("gNext")}</button>` : ""}
+    <p class="small gtip">${u("gArtTip")}</p></section>`);
+  if (!fin) G.t = setTimeout(()=>{ if (G && G.k==="art" && G.picked===null) artPick("time"); }, ART_MS);
+  else document.querySelector(".gnext")?.focus();
+}
+function artPick(a){ const n = G.list[G.i]; G.picked = a; G.res.push(a===n[0]); artRender(); speak(nFull(n)); }
+
+/* 2. memory cards */
+function memStart(){
+  gStop(); const pick = []; for (const n of shuffle(NOUNS)) { if (!pick.some(p=>nMean(p)===nMean(n))) pick.push(n); if (pick.length===6) break; }
+  const cards = shuffle(pick.flatMap((n,i)=>[{p:i,de:true,t:nFull(n)},{p:i,de:false,t:nMean(n)}]));
+  G = {k:"mem", cards, open:[], got:new Set(), moves:0, lock:false};
+  stage(`<section class="gbox"><div class="gstat"><span>${u("gMoves")}: <b id="mmoves">0</b></span><span>${u("gPairs")}: <b id="mpairs">0</b> / 6</span></div>
+   <div class="memgrid">${cards.map((c,i)=>`<button class="mcard" data-i="${i}" aria-label="Card ${i+1}"><span class="mback" aria-hidden="true"></span><span class="mface${c.de?" de":""}"${c.de?' lang="de"':""}>${esc(c.t)}</span></button>`).join("")}</div>
+   <p class="small gtip">${u("gMemTip")}</p></section>`);
+}
+function memFlip(btn){
+  if (!G || G.k!=="mem" || G.lock) return; const i = +btn.dataset.i, c = G.cards[i];
+  if (G.got.has(c.p) || G.open.includes(i)) return;
+  btn.classList.add("open"); btn.setAttribute("aria-label", c.t); G.open.push(i); if (c.de) speak(c.t);
+  if (G.open.length<2) return;
+  G.moves++; document.getElementById("mmoves").textContent = G.moves;
+  const [a,b] = G.open, all = document.querySelectorAll(".mcard");
+  if (G.cards[a].p===G.cards[b].p) {
+    G.got.add(c.p); G.open = []; all[a].classList.add("got"); all[b].classList.add("got"); document.getElementById("mpairs").textContent = G.got.size;
+    if (G.got.size===6) { const bm = best("mem", G.moves, true); G.t = setTimeout(()=>stage(gDone("mem", u("g2t"), `${G.moves} ${u("gMoves").toLowerCase()}`, `${u("gBest")}: ${bm} ${u("gMoves").toLowerCase()}`, G.moves<=10)), 700); }
+  } else {
+    G.lock = true; all[a].classList.add("miss"); all[b].classList.add("miss");
+    G.t = setTimeout(()=>{ [a,b].forEach(j=>{ all[j].classList.remove("open","miss"); all[j].setAttribute("aria-label","Card "+(j+1)); }); G.open = []; G.lock = false; }, 1000);
+  }
+}
+
+/* 3. sentence builder */
+const SATZ_N = 6;
+function satzStart(){ gStop(); G = {k:"satz", list:shuffle(ORDERS()).slice(0,SATZ_N), i:0, res:[]}; satzRound(); }
+function satzRound(){
+  const e = G.list[G.i];
+  if (!e) { const sc = G.res.filter(Boolean).length, b = best("satz", sc); stage(gDone("satz", u("g3t"), `${sc} / ${SATZ_N}`, `${u("gBest")}: ${b} / ${SATZ_N}`, sc>=5)); return; }
+  let w = shuffle(e.w); for (let k=0;k<5 && norm(w.join(" "))===norm(e.a[0]);k++) w = shuffle(e.w);
+  G.pool = w.map((t,j)=>({t,j})); G.built = []; G.done = null; satzRender();
+}
+function satzRender(){
+  const e = G.list[G.i], fin = G.done!==null;
+  stage(`<section class="gbox">${dots(SATZ_N, G.i, G.res)}
+   <div class="sbuilt${fin?(G.done?" ok":" no"):""}" lang="de">${G.built.map(x=>`<button class="schip in" data-j="${x.j}"${fin?" disabled":""}>${esc(x.t)}</button>`).join("") || `<span class="sph">…</span>`}</div>
+   <div class="spool" lang="de">${G.pool.map(x=>`<button class="schip" data-j="${x.j}"${G.built.some(b=>b.j===x.j)||fin?" disabled":""}>${esc(x.t)}</button>`).join("")}</div>
+   <div class="gfb" aria-live="polite">${fin ? (G.done ? `<b class="okc">${u("gRight")}</b> <span lang="de">${esc(e.a[0])}</span>` : `<b class="noc">${u("gAnsIs")}</b> <span lang="de">${esc(e.a[0])}</span>`) : ""}</div>
+   ${fin ? `<button class="btn gnext" data-g="satz">${u("gNext")}</button>` : `<button class="btn mango gcheck"${G.built.length===G.pool.length?"":" disabled"}>${u("gCheck")}</button>`}
+   <p class="small gtip">${u("gSatzTip")}</p></section>`);
+  if (fin) document.querySelector(".gnext")?.focus();
+}
+
+/* 4. listening game */
+const HEAR_N = 8;
+function hearStart(){ gStop(); G = {k:"hear", list:shuffle(NOUNS).slice(0,HEAR_N), i:0, res:[], picked:null}; hearRound(); }
+function hearRound(){
+  const n = G.list[G.i];
+  if (!n) { const sc = G.res.filter(Boolean).length, b = best("hear", sc); stage(gDone("hear", u("g4t"), `${sc} / ${HEAR_N}`, `${u("gBest")}: ${b} / ${HEAR_N}`, sc>=6)); return; }
+  const others = shuffle(NOUNS.filter(x=>nMean(x)!==nMean(n))).filter((x,j,a)=>a.findIndex(y=>nMean(y)===nMean(x))===j).slice(0,3);
+  G.opts = shuffle([n, ...others]); G.picked = null; hearRender(); speak(nFull(n));
+}
+function hearRender(){
+  const n = G.list[G.i], fin = G.picked!==null;
+  stage(`<section class="gbox">${dots(HEAR_N, G.i, G.res)}
+   ${synth ? "" : `<p class="gwarn">${u("gNoVoice")}</p>`}
+   <button class="play bigplay" data-say="${esc(nFull(n))}" aria-label="${esc(u("gListen"))}">${SPK}</button>
+   <p class="gword sm" lang="de">${fin ? `<span class="c-${n[0]}">${n[0]}</span> ${n[1]}` : "&nbsp;"}</p>
+   <div class="hopts">${G.opts.map((o,j)=>{ let c = "hopt"; if (fin){ if (o===n) c+=" g-ok"; else if (j===G.picked) c+=" g-no"; } return `<button class="${c}" data-j="${j}"${fin?" disabled":""}>${esc(nMean(o))}</button>`; }).join("")}</div>
+   <div class="gfb" aria-live="polite">${fin ? (G.opts[G.picked]===n ? `<b class="okc">${u("gRight")}</b>` : `<b class="noc">${u("gAnsIs")}</b> ${esc(nMean(n))}`) : ""}</div>
+   ${fin ? `<button class="btn gnext" data-g="hear">${u("gNext")}</button>` : ""}
+   <p class="small gtip">${u("gHearTip")}</p></section>`);
+  if (fin) document.querySelector(".gnext")?.focus();
+}
+
+function viewGame(id){
+  const m = {"g-artikel":["art",u("g1t"),u("gArtTip"),()=>best("art")],"g-memory":["mem",u("g2t"),u("gMemTip"),()=>best("mem")],
+             "g-satz":["satz",u("g3t"),u("gSatzTip"),()=>best("satz")],"g-hoeren":["hear",u("g4t"),u("gHearTip"),()=>best("hear")]}[id];
+  const b = m[3](); const bt = b==null ? "" : (m[0]==="mem" ? `${u("gBest")}: ${b} ${u("gMoves").toLowerCase()}` : `${u("gBest")}: ${b} / ${m[0]==="art"?ART_N:m[0]==="satz"?SATZ_N:HEAR_N}`);
+  G = null; return gWrap(m[1], gIntro(m[0], m[1], m[2], bt));
+}
+
+document.addEventListener("click", e => {
+  const st = e.target.closest(".gstart");
+  if (st) { const k = st.dataset.g; ({art:artStart, mem:memStart, satz:satzStart, hear:hearStart})[k](); document.getElementById("gstage")?.scrollIntoView({block:"start"}); return; }
+  if (!G) return;
+  if (G.k==="art") { const a = e.target.closest(".artbtn"); if (a && !a.disabled && G.picked===null) { gStop(); artPick(a.dataset.a); return; }
+    if (e.target.closest(".gnext")) { G.i++; G.picked = null; artRender(); return; } }
+  if (G.k==="mem") { const c = e.target.closest(".mcard"); if (c) { memFlip(c); return; } }
+  if (G.k==="satz") {
+    const c = e.target.closest(".schip");
+    if (c && !c.disabled && G.done===null) { const j = +c.dataset.j; if (c.classList.contains("in")) G.built = G.built.filter(x=>x.j!==j); else G.built.push(G.pool.find(x=>x.j===j)); satzRender(); return; }
+    if (e.target.closest(".gcheck")) { const e2 = G.list[G.i]; const ok = e2.a.some(a=>norm(a)===norm(G.built.map(x=>x.t).join(" "))); G.done = ok; G.res.push(ok); satzRender(); speak(e2.a[0]); return; }
+    if (e.target.closest(".gnext")) { G.i++; satzRound(); return; }
+  }
+  if (G.k==="hear") {
+    const o = e.target.closest(".hopt"); if (o && !o.disabled && G.picked===null) { G.picked = +o.dataset.j; G.res.push(G.opts[G.picked]===G.list[G.i]); hearRender(); return; }
+    if (e.target.closest(".gnext")) { G.i++; hearRound(); return; }
+  }
+});
+
 /* ---------- router ---------- */
 function route(){
-  const h = location.hash.replace(/^#/,""); let m; CUR = null; RES = {}; FC = null; TS = null; if (TIMER) { clearInterval(TIMER); TIMER = null; }
+  const h = location.hash.replace(/^#/,""); let m; CUR = null; RES = {}; FC = null; TS = null; if (TIMER) { clearInterval(TIMER); TIMER = null; } gStop(); G = null;
   if (h==="a1"||h==="a2") app.innerHTML = viewLevel(h);
   else if ((m = h.match(/^(a1|a2)-(\d+)$/))) { app.innerHTML = viewLesson(m[1], +m[2]); const l = LEVELS[m[1]][+m[2]-1]; if (l) fcStart(l.w); }
   else if (h==="talk") app.innerHTML = viewTalkList();
@@ -1910,10 +2344,12 @@ function route(){
   else if (h==="grammar") app.innerHTML = viewGrammar();
   else if (h==="method") app.innerHTML = viewMethod();
   else if (h==="feedback") app.innerHTML = viewFeedback();
+  else if (h==="games") app.innerHTML = viewGames();
+  else if (/^g-(artikel|memory|satz|hoeren)$/.test(h)) app.innerHTML = viewGame(h);
   else app.innerHTML = viewHome();
   const cur = (re) => re.test(h) ? ' aria-current="page"' : "";
   document.getElementById("nav").innerHTML =
-    `<a href="#a1"${cur(/^a[12]/)}>${u("nav_lessons")}</a><a href="#talk"${cur(/^talk/)}>${u("nav_talk")}</a><a href="#real"${cur(/^real/)}>${u("nav_real")}</a><a href="#culture"${cur(/^culture/)}>${u("nav_culture")}</a><a href="#daily"${cur(/^daily/)}>${u("nav_daily")}</a><a href="#method"${cur(/^method/)}>${u("nav_method")}</a>`;
+    `<a href="#a1"${cur(/^a[12]/)}>${u("nav_lessons")}</a><a href="#talk"${cur(/^talk/)}>${u("nav_talk")}</a><a href="#games"${cur(/^(games|g-)/)}>${u("nav_games")}</a><a href="#real"${cur(/^real/)}>${u("nav_real")}</a><a href="#culture"${cur(/^culture/)}>${u("nav_culture")}</a><a href="#daily"${cur(/^daily/)}>${u("nav_daily")}</a><a href="#method"${cur(/^method/)}>${u("nav_method")}</a>`;
   document.getElementById("menubtn").textContent = u("menu");
   renderTabs(h);
   { const lb = document.getElementById("langbtn"); if (lb) lb.textContent = (S==="ml"?"മലയാളം":S==="mg"?"Manglish":"English") + " ▾"; }
