@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /impressum.html
 Disallow: /datenschutz.html
+Disallow: /tools/
 
 Sitemap: https://deutschpadikkam.netlify.app/sitemap.xml

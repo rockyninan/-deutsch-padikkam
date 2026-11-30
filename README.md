@@ -38,3 +38,12 @@ Netlify redeploys automatically. Learners keep their progress as long as the dom
 - Font licences (SIL Open Font License) in /fonts.
 
 Not legal advice. Have Impressum and Datenschutz checked again if you add payments, logins or analytics.
+
+## Lesson pages for Google
+
+`lessons/` holds one plain page per lesson so search engines can find each lesson.
+They are generated from the lesson data in `index.html`. After changing lessons, run:
+
+    node tools/build-seo-pages.js
+
+This rebuilds `lessons/` and `sitemap.xml`. Commit the result.
