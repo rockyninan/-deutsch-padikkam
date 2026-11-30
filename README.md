@@ -47,3 +47,11 @@ They are generated from the lesson data in `index.html`. After changing lessons,
     node tools/build-seo-pages.js
 
 This rebuilds `lessons/` and `sitemap.xml`. Commit the result.
+
+## Health check
+
+    python3 tools/check-site.py                     # checks the live site
+    python3 tools/check-site.py http://127.0.0.1:8000   # checks a local copy
+
+Checks every sitemap URL, all app pages on phone and desktop (errors, missing files,
+sideways scrolling, fonts), plays all four games, and tests the links on lesson pages.
