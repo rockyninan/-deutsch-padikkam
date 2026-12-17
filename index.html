@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>ജർമ്മൻ മലയാളത്തിൽ പഠിക്കാം | Learn German in Malayalam, free</title>
 <meta name="description" content="മലയാളത്തിലും Manglish-ലും ജർമ്മൻ പഠിക്കാം, free. A1, A2 പാഠങ്ങൾ, ഉച്ചാരണം, ദിവസവും ഉപയോഗിക്കുന്ന conversations, games. Learn German in Malayalam, Manglish and English, free.">
-<meta name="theme-color" content="#1B3A6B">
+<meta name="theme-color" content="#0B1220">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -726,6 +726,140 @@ footer .small{color:#C9D6EE}
   .artbtn{font-size:1.4rem}
 }
 @media (prefers-reduced-motion:reduce){.mcard{transition:none}.timer i{animation-name:tdown}.artbtn.g-ok,.artbtn.g-no,.hopt.g-ok,.hopt.g-no,.gend{animation:none}}
+
+/* ================= 2026-12 premium night theme (wins over everything above) ================= */
+html:not(#z){
+  color-scheme:dark;
+  --fh:'Anek Malayalam','Noto Sans Malayalam',system-ui,sans-serif;
+  --fb:'Anek Malayalam','Noto Sans Malayalam',system-ui,sans-serif;
+  --fd:'Baloo Chettan 2','Anek Malayalam',system-ui,sans-serif;
+  --page:#0B1220; --bg:#121C30; --bg2:#18243B; --ink:#EEF2F8; --muted:#9AA7BE; --line:#24324D;
+  --green:#E8B23A; --green2:#E8B23A; --edge:#B9871C; --on-green:#1A1203;
+  --tur:#E8B23A; --tur-soft:#2A2412; --tur-ink:#F3CD72; --mango-edge:#B9871C;
+  --red:#EE7B63; --ok:#59C08F; --der:#7FA6F5; --die:#F28A8F; --das:#5CCB97;
+}
+html:not(#z) body{background:var(--page);color:var(--ink);font-family:var(--fb)}
+html:not(#z) h1,html:not(#z) h2,html:not(#z) h3,html:not(#z) .sec-h,html:not(#z) h1.page{font-family:var(--fh);font-weight:700;letter-spacing:-.005em}
+/* flat surfaces, no chunky game shadows */
+html:not(#z) :is(.btn,.lv,.gtile,.opt,.chip,.ans,.card,.self,.play,.node,.gbox,.schip,.hopt,.artbtn,.demo,.quiz,.gram,.cc,.share,.tdone,.tcard,.tool,.paper,.step,.mcard .mback,.mcard .mface,.path .ok .node,.play.bigplay,.chip.in,.opt.right,.ans.right,.opt.wrong,.ans.wrong){box-shadow:none!important}
+html:not(#z) .btn{border-radius:999px;background:var(--tur);color:#1A1203;font-family:var(--fh);font-weight:700;padding:13px 24px 11px}
+html:not(#z) .btn:hover{background:#F3C55A}
+html:not(#z) .btn.ghost2{background:none;color:var(--ink);border:2px solid #4A5A78}
+html:not(#z) .btn.ghost2:hover{border-color:var(--ink);background:none}
+html:not(#z) :is(.quiz,.gram,.cc,.share,.tdone,.tcard,.tool,.paper,.step,.gbox){background:var(--bg);border:1px solid var(--line);border-radius:20px}
+html:not(#z) .gram{border-top:3px solid var(--tur)}
+html:not(#z) :is(.opt,.chip,.ans,.schip,.hopt){background:var(--page);border:2px solid var(--line);color:var(--ink)}
+html:not(#z) .card{background:var(--bg);border:1px solid var(--line)}
+html:not(#z) .card.flipped{background:var(--tur);color:#1A1203}
+html:not(#z) .play{background:var(--tur);color:#1A1203}
+html:not(#z) .node{background:var(--page);border:2px solid var(--line);color:var(--muted)}
+html:not(#z) .path .ok .node{background:var(--ok);border-color:var(--ok);color:#06130D}
+html:not(#z) .note{background:var(--tur-soft);border:1px solid #4A3F1C;color:var(--ink)}
+html:not(#z) .bub.them{background:var(--bg);border:1px solid var(--line)}
+html:not(#z) .bub.me{background:var(--tur);color:#1A1203}
+html:not(#z) .self{background:var(--bg);border:1px solid var(--line);color:var(--ink)}
+html:not(#z) .mcard .mback{background:var(--bg2) radial-gradient(circle,var(--tur) 0 12%,transparent 13%)}
+html:not(#z) .mcard .mback::after{border-color:rgba(255,255,255,.12)}
+html:not(#z) .link{border-bottom-color:var(--tur);color:var(--ink)}
+html:not(#z) a{color:inherit}
+html:not(#z) header.top{background:rgba(11,18,32,.92);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+html:not(#z) .brand .mark{display:none}
+html:not(#z) .brand b{font-family:var(--fh);font-weight:700}
+html:not(#z) nav.links a{font-family:var(--fh);font-weight:600;color:var(--muted)}
+html:not(#z) nav.links a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--tur)}
+html:not(#z) .toggle{background:var(--bg)}
+html:not(#z) .toggle button[aria-pressed="true"],html:not(#z) .speed button[aria-pressed="true"]{background:var(--tur);color:#1A1203}
+html:not(#z) footer{background:var(--page);border-top:1px solid var(--line);color:var(--muted)}
+html:not(#z) footer .small{color:var(--muted)}
+html:not(#z) .flinks a{color:var(--ink)!important}
+html:not(#z) .progress{background:var(--bg2);border:0}
+html:not(#z) .toollist li{border-bottom:1px solid var(--line)}
+@media (max-width:860px){
+  html:not(#z) .tabbar{background:rgba(11,18,32,.96);border-top:1px solid var(--line)}
+  html:not(#z) .tabbar a,html:not(#z) .tabbar button{color:var(--muted)}
+  html:not(#z) .tabbar [aria-current="page"]{color:var(--ink)}
+  html:not(#z) .tabbar [aria-current="page"] svg{background:var(--tur);color:#1A1203}
+  html:not(#z) .langbtn{background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+  html:not(#z) .sheet{background:var(--bg)!important;border:1px solid var(--line)!important}
+}
+
+/* premium home */
+.pb{display:inline-flex;align-items:center;font-family:var(--fh);font-weight:700;font-size:1.05rem;text-decoration:none;padding:13px 24px 11px;border-radius:999px;border:2px solid var(--tur);background:var(--tur);color:#1A1203!important;min-height:48px}
+.pb:hover{background:#F3C55A}
+.pb.line{background:none;border-color:#4A5A78;color:var(--ink)!important}
+.pb.line:hover{border-color:var(--ink)}
+.ph-hero{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,9fr);height:min(calc(100vh - 64px),820px);min-height:600px}
+.ph-txt{padding:40px 56px 48px max(22px,calc((100vw - 1200px)/2 + 22px));display:flex;flex-direction:column;justify-content:center}
+.ph-hero h1{font-family:var(--fh);font-weight:750;font-size:clamp(2.5rem,4.6vw,4.3rem);line-height:1.08;margin:0;letter-spacing:-.01em;max-width:11em}
+.ph-lead{color:var(--muted);font-size:1.16rem;max-width:32em;margin:20px 0 28px}
+.ph-cta{display:flex;flex-wrap:wrap;gap:12px}
+.ph-stats{display:flex;gap:40px;margin-top:44px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted)}
+.ph-stats b{display:block;color:var(--ink);font-size:1.9rem;font-weight:700;line-height:1.1}
+.ph-still{position:relative;margin:0;overflow:hidden;background:#000}
+.ph-still img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.ph-still figcaption{position:absolute;left:22px;right:22px;bottom:26px;background:rgba(11,18,32,.84);backdrop-filter:blur(6px);border-radius:16px;padding:12px 18px 10px;border:1px solid rgba(255,255,255,.08);display:flex;flex-direction:column}
+.ph-still figcaption span{color:var(--tur);font-weight:600;font-size:.9rem}
+.ph-still figcaption b{font-family:var(--fd);font-size:1.4rem;font-weight:700}
+.ph-still figcaption i{font-style:normal;color:var(--muted)}
+.ph-sec{margin-top:120px}
+.ph-sec h2{font-size:clamp(1.9rem,3.4vw,2.8rem);line-height:1.1;margin:0}
+.ph-sec .lead{color:var(--muted);max-width:34em;margin:12px 0 0}
+.ph-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.ph-eps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:32px}
+.ph-ep{text-decoration:none;display:flex;flex-direction:column;gap:2px}
+.ph-ep .pic{position:relative;display:block;aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--bg);margin-bottom:12px}
+.ph-ep img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.ph-ep:hover img{transform:scale(1.04)}
+.ph-ep .num{position:absolute;top:12px;left:12px;background:var(--tur);color:#1A1203;font-weight:700;font-size:.85rem;padding:3px 9px 1px;border-radius:8px}
+.ph-ep b{font-size:1.15rem;font-weight:700;line-height:1.3}
+.ph-ep [lang="de"]{color:var(--muted);font-family:var(--fd)}
+.ph-course{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:56px}
+.ph-course .side{position:sticky;top:96px;align-self:start}
+.ph-lvls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.ph-lv{background:var(--bg);border-radius:22px;padding:24px 22px 12px}
+.ph-lv h3{display:flex;align-items:baseline;gap:12px;margin:0 0 10px;font-size:1rem}
+.ph-lv h3 a{font-size:2.5rem;line-height:1;color:var(--tur);text-decoration:none;font-family:var(--fd)}
+.ph-lv h3 span{color:var(--muted);font-weight:500}
+.ph-lv ol{list-style:none;margin:0;padding:0}
+.ph-lv li a{display:grid;grid-template-columns:28px 1fr auto;gap:12px;padding:11px 0 9px;border-top:1px solid var(--line);text-decoration:none}
+.ph-lv li a:hover b{color:var(--tur)}
+.ph-lv .no{color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.ph-lv b{display:block;font-weight:650;line-height:1.3}
+.ph-lv i{display:block;font-style:normal;color:var(--muted);font-size:.95rem;font-family:var(--fd)}
+.ph-lv .dn{color:var(--ok);font-weight:700}
+.ph-try{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.ph-try .pb{margin-top:22px}
+.ph-scene{background:var(--bg);border-radius:24px;padding:26px}
+.ph-scene .who{font-weight:600;color:var(--muted);font-size:.92rem;margin:0}
+.ph-scene .said{font-family:var(--fd);font-size:1.55rem;font-weight:700;line-height:1.25;margin:2px 0 0}
+.ph-scene .mean{color:var(--muted);margin:2px 0 18px}
+.ph-pick{display:grid;gap:10px;margin-top:8px}
+.ph-pick button{font:inherit;font-family:var(--fd);font-weight:600;font-size:1.08rem;text-align:left;background:var(--page);color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:12px 16px 10px;cursor:pointer;min-height:48px}
+.ph-pick button:hover{border-color:#4A5A78}
+.ph-pick button.yes{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--page))}
+.ph-pick button.no{border-color:var(--red);background:color-mix(in srgb,var(--red) 12%,var(--page))}
+.ph-why{min-height:3.2em;margin:14px 2px 0}
+.ph-games ul{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.ph-games a{display:block;text-decoration:none;border-top:2px solid var(--tur);padding-top:14px}
+.ph-games b{display:block;font-weight:700;font-size:1.2rem}
+.ph-games span{color:var(--muted)}
+.ph-games a:hover b{color:var(--tur)}
+.ph-sec.tools{margin-bottom:40px}
+@media (max-width:900px){
+  .ph-hero{grid-template-columns:1fr;height:auto;min-height:0}
+  .ph-still{order:-1;height:58vh;max-height:520px}
+  .ph-txt{padding:28px 18px 8px}
+  .ph-stats{gap:28px}
+  .ph-sec{margin-top:80px}
+  .ph-eps{grid-template-columns:repeat(4,76%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+  .ph-eps>*{scroll-snap-align:start}
+  .ph-course,.ph-try{grid-template-columns:1fr;gap:26px}
+  .ph-course .side{position:static}
+  .ph-lvls{grid-template-columns:1fr}
+  .ph-games ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ph-scene{padding:20px 16px}
+}
+@media (prefers-reduced-motion:reduce){.ph-ep img{transition:none}}
 </style>
 </head>
 <body>
@@ -749,7 +883,7 @@ footer .small{color:#C9D6EE}
 <nav class="sheet" id="sheet" aria-label="Menu"></nav>
 <footer><div class="wrap row">
   <div style="max-width:36em"><p id="foot" style="margin:0"></p><p class="novoice" id="novoice"></p>
-    <p class="flinks"><a href="/lessons/">All lessons</a><a href="#feedback">Feedback</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p></div>
+    <p class="flinks"><a href="https://www.youtube.com/@deutschpadikkam-h7f">YouTube</a><a href="https://www.instagram.com/deutsch_padikkam/">Instagram</a><a href="/lessons/">All lessons</a><a href="#feedback">Feedback</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p></div>
   <p style="margin:0" class="small">Updated 30.11.2026</p>
 </div></footer>
 
@@ -1812,41 +1946,6 @@ const TOOLS = () => [
   ["#culture","brain",u("nav_culture"),`${CULTURE.length} cards + quiz`],
   ["#daily","dumbbell",u("nav_daily"),L(u("mixH")) + " + self-talk"]
 ];
-function viewHome(){
-  const enMode = S==="en"; const mlS = enMode ? ["because","I","want","to work","in Germany"] : S!=="mg" ? ["Germany-ൽ","work","ചെയ്യാൻ","ആഗ്രഹിക്കുന്നു"] : ["Germany il","work","cheyyaan","aagrahikkunnu"];
-  return `<section class="wrap hero">
-    <div>
-            <h1>${u("hero1")}</h1>
-      <p class="sub">${u("heroSub")}</p>
-      <div class="cta"><a class="btn" href="#a1">${u("startA1")}</a><a class="link" href="#talk-1">${u("seeTalk")}</a></div>
-      <div class="demo" id="demo">${demoHTML()}</div>
-    </div>
-    <div class="art">${HERO_ART}</div>
-  </section>
-  <section class="wrap levels">
-    <a class="lv a1" href="#a1"><div class="big" lang="de">A1</div><h2>${u("lvA1")}</h2><p>${u("a1desc")}</p><div class="go"><span>${A1.length} ${u("lessonsN")}</span></div></a>
-    <a class="lv a2" href="#a2"><div class="big" lang="de">A2</div><h2>${u("lvA2")}</h2><p>${u("a2desc")}</p><div class="go"><span>${A2.length} ${u("lessonsN")}</span></div></a>
-  </section>
-  <section class="wrap gamestrip">
-    <h2 class="sec-h">${u("gamesH")}</h2><p class="lead" style="margin:0">${u("gamesP")}</p>
-    <div class="gtiles">${GAMES().map(g=>`<a class="gtile" href="#${g[0]}">${GICON[g[1]]}<b>${g[2]}</b><span>${g[3]}</span></a>`).join("")}</div>
-  </section>
-  <section class="wrap tools">
-    <h2 class="sec-h" style="margin-top:0">${u("toolsH")}</h2><p class="lead" style="margin-bottom:24px">${u("toolsP")}</p>
-    <ul class="toollist">${TOOLS().map(t=>`<li><a href="${t[0]}">${t[2]}</a><span>${esc(t[3])}</span></li>`).join("")}</ul>
-    ${shareBox("Deutsch Padikkam")}<div style="height:64px"></div>
-  </section>
-  <section class="feature"><div class="wrap grid">
-    <div><h2>${u("featH")}</h2><p>${u("featP")}</p><p>${u("featP2")}</p></div>
-    <div>
-      <p class="sent-l">${enMode?"English":u("lblML")}</p>
-      <div class="sent">${mlS.map((w,i)=>`<span${i===(enMode?2:3)?' class="v"':''}>${w}</span>`).join("")}</div>
-      <p class="sent-l">${u("lblDE")}</p>
-      <div class="sent de" lang="de">${["weil","ich","in Deutschland","arbeiten","möchte"].map((w,i)=>`<span${i===4?' class="v"':''}>${w}</span>`).join("")}</div>
-    </div>
-  </div></section>`;
-}
-
 function viewLevel(k){
   const list = LEVELS[k], done = list.filter((_,i)=>DONE[k+"-"+(i+1)]).length;
   return `<div class="wrap narrow">${crumb()}
@@ -2330,6 +2429,89 @@ document.addEventListener("click", e => {
     const o = e.target.closest(".hopt"); if (o && !o.disabled && G.picked===null) { G.picked = +o.dataset.j; G.res.push(G.opts[G.picked]===G.list[G.i]); hearRender(); return; }
     if (e.target.closest(".gnext")) { G.i++; hearRound(); return; }
   }
+});
+
+function viewHome(){
+  const t0 = TALK[0], st = t0.steps[0], nL = A1.length + A2.length;
+  const row = (k,l,i) => `<li><a href="#${k}-${i+1}"><span class="no">${i+1}</span><span><b>${esc(L(l.t))}</b><i lang="de">${l.de}</i></span>${DONE[k+"-"+(i+1)]?`<span class="dn" aria-label="done">✓</span>`:""}</a></li>`;
+  return `<section class="ph-hero">
+    <div class="ph-txt">
+      <h1>${u("pH1")}</h1>
+      <p class="ph-lead">${u("pLead")}</p>
+      <div class="ph-cta"><a class="pb" href="#a1-1">${u("pStart")}</a><a class="pb line" href="#watch">${u("pWatch")}</a></div>
+      <div class="ph-stats"><span><b>${nL}</b>lessons</span><span><b>${TALK.length}</b>conversations</span><span><b>${GAMES().length}</b>games</span></div>
+    </div>
+    <figure class="ph-still"><img src="img/hero-ep8.jpg" alt="Manu at airport passport control at night, facing the officer" width="864" height="1296" fetchpriority="high">
+      <figcaption><span>Episode 8, passport control</span><b lang="de">Der Nächste, bitte!</b><i>Next, please!</i></figcaption></figure>
+  </section>
+  <section class="wrap ph-sec" id="watch">
+    <div class="ph-head"><div><h2>${u("epH")}</h2><p class="lead">${u("epP")}</p></div><a class="pb line" href="${YT}">${u("ytBtn")}</a></div>
+    <div class="ph-eps">${EPS.map(e=>`<a class="ph-ep" href="${e[3]}"><span class="pic"><img src="img/${e[2]}" alt="" width="560" height="560" loading="lazy"><span class="num">EP ${e[0]}</span></span><b>${e[1]}</b><span lang="de">${e[4]}</span></a>`).join("")}</div>
+  </section>
+  <section class="wrap ph-sec ph-course" id="course">
+    <div class="side"><h2>${u("crsH")}, ${nL} lessons</h2><p class="lead">${u("crsP")}</p></div>
+    <div class="ph-lvls">
+      <div class="ph-lv"><h3><a href="#a1">A1</a><span>${u("a1sub")}</span></h3><ol>${A1.map((l,i)=>row("a1",l,i)).join("")}</ol></div>
+      <div class="ph-lv"><h3><a href="#a2">A2</a><span>${u("a2sub")}</span></h3><ol>${A2.map((l,i)=>row("a2",l,i)).join("")}</ol></div>
+    </div>
+  </section>
+  <section class="wrap ph-sec ph-try">
+    <div><h2>${u("tryH")}</h2><p class="lead">${u("tryP")}</p><a class="pb line" href="#talk">${u("tryAll")} (${TALK.length})</a></div>
+    <div class="ph-scene"><p class="who">Bäckerin</p><p class="said" lang="de">${esc(st.n)}</p><p class="mean">${esc(L(st.tr))}</p>
+      <p class="who">${u("you")}</p>
+      <div class="ph-pick" lang="de">${st.o.map((o,j)=>`<button data-j="${j}">${esc(o.d)}</button>`).join("")}</div>
+      <p class="ph-why" aria-live="polite"></p></div>
+  </section>
+  <section class="wrap ph-sec ph-games" id="games-home">
+    <h2>${u("gamesH")}</h2>
+    <ul>${GAMES().map(g=>`<li><a href="#${g[0]}"><b>${g[2]}</b><span>${g[3]}</span></a></li>`).join("")}</ul>
+  </section>
+  <section class="wrap ph-sec tools">
+    <h2>${u("toolsH")}</h2><p class="lead" style="margin-bottom:24px">${u("toolsP")}</p>
+    <ul class="toollist">${TOOLS().map(t=>`<li><a href="${t[0]}">${t[2]}</a><span>${esc(t[3])}</span></li>`).join("")}</ul>
+    ${shareBox("Deutsch Padikkam")}<div style="height:24px"></div>
+  </section>`;
+}
+const YT = "https://www.youtube.com/@deutschpadikkam-h7f", IG = "https://www.instagram.com/deutsch_padikkam/";
+/* [episode, title, image, link, German line] newest first */
+const EPS = [
+  [10, "Customs found Amma's pickle", "ep10.jpg", "https://www.youtube.com/shorts/ICW50qtIAUY", "Nichts! Nein!"],
+  [9, "Wrong suitcase", "ep9.jpg", "https://www.youtube.com/shorts/qQSOoTwLlUc", "Moment… mein Koffer ist blau!"],
+  [8, "Passport control", "ep8.jpg", YT + "/shorts", "Reisepass und Visum, bitte."],
+  [3, "Visa checklist", "ep3.jpg", YT + "/shorts", "der Reisepass, die Zulassung"]
+];
+Object.assign(UI,{
+  pH1:["ജർമ്മനിയിൽ ആദ്യ ദിവസം മുതൽ സംസാരിക്കാം.","Germany il aadya divasam muthal samsaarikkaam."],
+  pLead:["Kerala-യിൽ നിന്ന് Germany-യിലേക്ക് പോകുന്ന Manu-വിനൊപ്പം German പഠിക്കാം. മലയാളത്തിൽ, A1 മുതൽ A2 വരെ, free ആയി.","Kerala yil ninn Germany yilekk pokunna Manu vinoppam German padikkaam. Malayalathil, A1 muthal A2 vare, free aayi."],
+  pStart:["Lesson 1 തുടങ്ങാം","Lesson 1 thudangaam"], pWatch:["Episodes കാണാം","Episodes kaanaam"],
+  epH:["Manu-ന്റെ യാത്ര","Manu nte yaathra"],
+  epP:["ഓരോ episode-ഉം ഒരു ശരിക്കുള്ള situation. കണ്ടിട്ട്, അതിലെ German ഇവിടെ practice ചെയ്യാം. പുതിയ episodes തിങ്കൾ, ബുധൻ, വെള്ളി.","Oro episode um oru sharikkulla situation. Kandittu, athile German ivide practice cheyyaam. Puthiya episodes thinkal, budhan, velli."],
+  ytBtn:["YouTube-ൽ കാണാം","YouTube il kaanaam"],
+  crsH:["രണ്ട് levels","Randu levels"],
+  crsP:["ഓരോ lesson-ഉം 10 മിനിറ്റ്: words കേൾക്കാം, grammar മലയാളത്തിൽ, പിന്നെ exercises. Login വേണ്ട, progress ഈ phone-ൽ തന്നെ save ആകും.","Oro lesson um 10 minute: words kelkkaam, grammar malayalathil, pinne exercises. Login venda, progress ee phone il thanne save aakum."],
+  a1sub:["തുടക്കക്കാർക്ക്","Thudakkakkaarkk"], a2sub:["സ്വന്തമായി സംസാരിക്കാൻ","Swanthamaayi samsaarikkaan"],
+  tryH:["Bakery-യിൽ, ആദ്യത്തെ ദിവസം","Bakery yil, aadyathe divasam"],
+  tryP:["Bäcker ചോദിക്കുന്നു, നിങ്ങൾ മറുപടി തിരഞ്ഞെടുക്കുന്നു. തെറ്റിയാൽ എന്തുകൊണ്ട് എന്ന് പറഞ്ഞുതരും.","Bäcker chodikkunnu, ningal marupadi thiranjedukkunnu. Thettiyaal enthukond enn paranjutharum."],
+  tryAll:["എല്ലാ conversations","Ella conversations"], you:["നിങ്ങൾ","Ningal"]
+});
+Object.assign(EN_MAP,{
+  "Germany il aadya divasam muthal samsaarikkaam.":"Speak German from your first day in Germany.",
+  "Kerala yil ninn Germany yilekk pokunna Manu vinoppam German padikkaam. Malayalathil, A1 muthal A2 vare, free aayi.":"Learn German with Manu on his way from Kerala to Germany. Explained in Malayalam and English, A1 to A2, free.",
+  "Lesson 1 thudangaam":"Start lesson 1","Episodes kaanaam":"Watch episodes","Manu nte yaathra":"Manu's journey",
+  "Oro episode um oru sharikkulla situation. Kandittu, athile German ivide practice cheyyaam. Puthiya episodes thinkal, budhan, velli.":"Each episode is a real situation. Watch it, then practise its German here. New episodes on Monday, Wednesday and Friday.",
+  "YouTube il kaanaam":"Watch on YouTube","Randu levels":"Two levels",
+  "Oro lesson um 10 minute: words kelkkaam, grammar malayalathil, pinne exercises. Login venda, progress ee phone il thanne save aakum.":"Each lesson takes about 10 minutes: listen to the words, read the grammar, then do the exercises. No login. Your progress is saved on this device.",
+  "Thudakkakkaarkk":"For beginners","Swanthamaayi samsaarikkaan":"To speak on your own",
+  "Bakery yil, aadyathe divasam":"At the bakery, day one",
+  "Bäcker chodikkunnu, ningal marupadi thiranjedukkunnu. Thettiyaal enthukond enn paranjutharum.":"The baker asks, you pick a reply. If it's wrong, you're told why.",
+  "Ella conversations":"All conversations","Ningal":"You"
+});
+document.addEventListener("click", e => {
+  const b = e.target.closest(".ph-pick button"); if (!b) return;
+  const o = TALK[0].steps[0].o[+b.dataset.j];
+  document.querySelectorAll(".ph-pick button").forEach(x=>x.classList.remove("yes","no"));
+  b.classList.add(o.ok ? "yes" : "no");
+  const w = document.querySelector(".ph-why"); w.textContent = L(o.fb); speak(o.d);
 });
 
 /* ---------- router ---------- */

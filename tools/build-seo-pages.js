@@ -35,13 +35,13 @@ const page = ({ title, desc, url, body, ld }) => `<!DOCTYPE html>
 <meta property="og:image" content="${SITE}/og-image.png">
 <meta property="og:locale" content="ml_IN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1B3A6B">
+<meta name="theme-color" content="#0B1220">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/lessons/lessons.css">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="/"><img src="/favicon.svg" width="30" height="30" alt=""><b>ജർമ്മൻ പഠിക്കാം</b><small>Deutsch Padikkam</small></a></div></header>
+<header><div class="wrap"><a class="brand" href="/"><b>ജർമ്മൻ പഠിക്കാം</b><small>Deutsch Padikkam</small></a></div></header>
 <main class="wrap">
 ${body}
 </main>
